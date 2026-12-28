@@ -1,34 +1,48 @@
 ---
 title: Aperçu du CentralCorp Launcher
-description: Découvrez l’interface du launcher Minecraft CentralCorp, la gestion des comptes Azuriom, des skins et des mods optionnels.
+description: "Découvrez les écrans du launcher Minecraft CentralCorp v5 (Tauri v2) : accueil, connexion hybride, comptes, skin 3D, mods optionnels et logs anonymisés."
 ---
 
 # Aperçu du Launcher
 
-Découvrez les différentes fonctionnalités du CentralCorp Launcher à travers ces captures d'écran.
+Découvrez l’interface du **CentralCorp Launcher** (propulsé par Tauri v2 & Rust). **100 % des écrans ci-dessous sont personnalisables sans coder** depuis l’[UI Studio](/fr/features/ui-studio).
 
-## 1. Écran d'accueil
+## 1. Écran d’accueil
 
-L'interface principale du launcher avec un design moderne et intuitif.
+Navigation responsive, sélecteur d’instance, statut serveur en temps réel, actualités, profil joueur et bouton de lancement.
 
-![Écran d’accueil du CentralCorp Minecraft Launcher](/img/image.png)
+![Écran d’accueil du CentralCorp Launcher](/img/v2/launcher-home.png)
 
-## 2. Page des comptes
+## 2. Connexion (Azuriom, Microsoft ou Hybride)
 
-Gérez facilement vos comptes Minecraft.
+L’écran de connexion s’adapte automatiquement au mode choisi (`azuriom`, `microsoft` ou `both`/hybride). Les liens *Mot de passe oublié* et *Pas de compte ?* sont pré-remplis automatiquement à partir de l’URL Azuriom.
 
-![Gestion des comptes Azuriom dans CentralCorp Launcher](/img/image2.png)
+![Écran de connexion hybride du CentralCorp Launcher](/img/v2/launcher-login.png)
 
-## 3. Changeur de skin
+## 3. Gestion multi-comptes
 
-Visualisez votre skin en 3D grâce au Skin3D viewer intégré.
+Connectez et basculez entre plusieurs comptes Azuriom et Microsoft depuis les paramètres.
 
-![Aperçu du skin du joueur dans CentralCorp Launcher](/img/image3.png)
+![Gestion des comptes dans CentralCorp Launcher](/img/v2/launcher-accounts.png)
 
-## 4. Mods Optionnels
+## 4. Skin 3D & capes officielles
 
-Activez ou désactivez les mods optionnels selon vos préférences.
+Visualisez votre skin en 3D, basculez entre les modèles Classic/Slim, importez un PNG par glisser-déposer et choisissez une cape officielle Microsoft.
 
-![Sélection des mods optionnels dans CentralCorp Launcher](/img/image4.png)
+![Aperçu 3D du skin dans CentralCorp Launcher](/img/v2/launcher-skin.png)
 
-Pour administrer ces fonctions depuis le web, découvrez le [Minecraft Launcher Panel CentralCorp](/fr/minecraft-launcher-panel). Vous pouvez ensuite [installer CentralCorp](/fr/install/prerequis).
+## 5. Mods optionnels
+
+Activez ou désactivez en un clic les mods optionnels configurés sur l’instance active.
+
+![Sélection des mods optionnels dans CentralCorp Launcher](/img/v2/launcher-mods.png)
+
+## 6. Logs anonymisés & ID de support
+
+Les joueurs peuvent consulter les logs du launcher et de Minecraft (avec masquage automatique des tokens, UUID, pseudos, e-mails, IP et chemins locaux) puis les envoyer au panel/plugin en un clic. Un identifiant unique (`CC-XXXX-XXXX`) apparaît uniquement après envoi pour faciliter le support sur Discord.
+
+![Onglet Logs anonymisés dans CentralCorp Launcher](/img/v2/launcher-logs.png)
+
+---
+
+Pour personnaliser chacun de ces écrans, consultez le guide [UI Studio](/fr/features/ui-studio) ou commencez l’[installation](/fr/install/prerequis).

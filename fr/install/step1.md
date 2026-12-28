@@ -1,65 +1,34 @@
 ---
-title: Forker le code source de CentralCorp Launcher
-description: Créez votre fork public du launcher Minecraft CentralCorp, clonez le code source et préparez sa configuration locale.
+title: "Étape 1 : Créer le fork GitHub"
+description: Forkez le repository CentralCorp-Launcher sur votre compte GitHub pour pouvoir le personnaliser et le compiler automatiquement.
 ---
 
-# Étape 1 : Configuration GitHub
+# Étape 1 : GitHub & Fork du Launcher
 
 ::: info 🎯 Objectif
-Dans cette étape, nous allons forker le projet CentralCorp Launcher et le cloner sur votre machine locale.
+Créer votre copie personnelle du launcher afin d’en modifier l’identité, l’URL du panel et déclencher la compilation automatique via GitHub Actions.
 :::
 
-## 1. Forker le Projet 🔄
+## 1. Forker le dépôt Launcher
 
-::: danger ⚠️ Licence
-Le launcher est publié sous CC BY-NC 4.0. Conservez l’attribution, indiquez vos modifications et vérifiez la restriction d’usage commercial avant de partager votre version. Le terme « open source » ne décrit pas précisément cette licence non commerciale.
-:::
+1. Connectez-vous sur [GitHub](https://github.com/).
+2. Ouvrez [CentralCorp/CentralCorp-Launcher](https://github.com/CentralCorp/CentralCorp-Launcher).
+3. Cliquez sur **Fork** en haut à droite.
+4. Choisissez votre compte ou organisation, puis validez avec **Create fork**.
 
-### Instructions
+## 2. Cloner le fork sur votre PC
 
-1. Rendez-vous sur [ce lien](https://github.com/CentralCorp/CentralCorp-Launcher/fork) pour forker le projet
+Avec **GitHub Desktop** : `File` → `Clone Repository` → sélectionnez votre fork.
 
-::: tip ✅ Vérification
-Après le fork, vous devriez voir le projet dans votre compte GitHub avec la mention "forked from CentralCorp/CentralCorp-Launcher"
-:::
+Ou en ligne de commande :
 
-## 2. Cloner le Projet 💻
-
-::: code-group
-
-```bash [GitHub Desktop]
-# 1. Créez un dossier vide sur votre PC
-# 2. Ouvrez GitHub Desktop
-# 3. Cliquez sur File > Clone Repository
-# 4. Sélectionnez le dossier créé
-# 5. Choisissez le repository forké du CentralCorp Launcher
-# 6. Cliquez sur "Clone"
+```bash
+git clone https://github.com/VOTRE-PSEUDO/CentralCorp-Launcher.git
+cd CentralCorp-Launcher
 ```
 
-```bash [Git CLI]
-# PLUS COMPLIQUÉ QUE GitHub Desktop
-# Créez et accédez au dossier
-mkdir centralcorp-launcher
-cd centralcorp-launcher
-
-# Clonez le repository
-git clone https://github.com/VOTRE-USERNAME/VOTRE-REPO.git .
-```
-
+::: tip 💡 Mettez à jour facilement
+En conservant le lien avec le fork d’origine, vous pourrez récupérer les nouvelles mises à jour (correctifs, compatibilité Minecraft, UI Studio) via **Sync fork** sur GitHub.
 :::
 
-::: tip 💡 Conseil
-Assurez-vous d'avoir [Git](https://git-scm.com/) installé sur votre machine avant de commencer le clonage.
-:::
-
-## Prochaines Étapes 🎯
-
-Une fois le clonage terminé, vous aurez une copie locale du projet sur votre machine. 🚀
-
-Vous pourrez ensuite [configurer votre launcher Minecraft](/fr/install/step2). Pour une vue d’ensemble, consultez la page [Minecraft Launcher Panel](/fr/minecraft-launcher-panel).
-
-::: info ❓ Besoin d'aide ?
-Si vous rencontrez des problèmes, n'hésitez pas à :
-- Vérifier les [issues GitHub](https://github.com/CentralCorp/CentralCorp-Launcher/issues)
-- Rejoindre notre [Discord](https://discord.gg/VCmNXHvf77)
-:::
+Passez à l’[Étape 2 : Configuration du Launcher](/fr/install/step2).

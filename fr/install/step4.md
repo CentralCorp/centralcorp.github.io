@@ -1,67 +1,55 @@
 ---
-title: Configurer le panel launcher Minecraft CentralCorp
-description: Reliez le panel à Azuriom et gérez les fichiers, mods, configurations et ressources synchronisés par le launcher Minecraft.
+title: "Étape 4 : Configuration complète"
+description: Configurez les instances, loaders (Vanilla/Forge/Fabric/NeoForge/Quilt), fichiers, explorateur Ignore, mods optionnels, whitelist et maintenance.
 ---
 
-# Étape 4 : Configuration du Panel
+# Étape 4 : Configuration complète
 
-::: info 🎯 Prérequis
-Assurez-vous d'avoir suivi et complété l'étape 3 concernant l'installation du panel avant de continuer.
-:::
+Une fois connecté au panel (ou au plugin Azuriom), configurez vos instances et vos services.
 
-## 1. Connexion au Panel 🔐
+## 1. Multi-instances & sélecteur actif
 
-1. Accédez à l'URL de votre panel
-2. Connectez-vous avec vos identifiants administrateur
+Dans **Launcher & Contenu → Instances**, créez autant d’instances que souhaité (ex. *Survival Modded*, *Vanilla+*). Utilisez le **sélecteur d’instance active** en haut du panel pour basculer entre vos instances avant de modifier leur Loader, leurs mods optionnels, leurs fichiers ignorés, leur whitelist ou leur maintenance.
 
+![Gestion des instances CentralCorp](/img/v2/panel-instances.png)
 
-## 2. Configuration Principale 🎯
+## 2. Loader, Vanilla, Java & RAM
 
-### URL du Site Azuriom
-![Configuration Azuriom du panel CentralCorp](/img/config.png)
-::: warning ⚠️ Format Important
-L'URL doit être saisie **sans** slash final :
-- ✅ `https://votresite.fr`
-- ❌ `https://votresite.fr/`
+Dans l’onglet **Loader** de l’instance active :
+- Choisissez la **version Minecraft** (ex. `1.20.1`, `1.21.1`).
+- Choisissez le **type de loader** :
+  - **`Vanilla`** — masque automatiquement les champs de build et désactive le loader.
+  - **`Forge`**, **`Fabric`**, **`LegacyFabric`**, **`NeoForge`**, **`Quilt`** — sélectionnez la version exacte du build.
+- Définissez la **RAM min / max** par défaut, la **version Java** souhaitée, l’option **Java embarqué**, la **vérification d’intégrité des fichiers**, ainsi que les **arguments JVM / jeu**.
 
-L'Api Key est à récupérer sur votre site Azuriom dans le plugin `API-extender`.
-:::
+![Configuration du Loader et de la RAM](/img/v2/panel-loader.png)
 
-## 4. Gestion des Fichiers 📁
+## 3. Gestionnaire de fichiers & explorateur `Ignore`
 
-### Via Panel
+Placez vos dossiers `mods/`, `config/`, `resourcepacks/`, `shaderpacks/` dans le **Gestionnaire de fichiers** (autonome dans *Launcher & Contenu*).
 
-Accédez au gestionnaire de fichiers du panel :
-![Gestionnaire de fichiers du panel CentralCorp pour launcher Minecraft](/img/fileman.png)
+Dans l’onglet **Ignore**, parcourez directement les dossiers/fichiers de l’instance active grâce à l’explorateur intégré : cliquez sur **Sélectionner** pour exclure un chemin de la synchronisation (ex. `options.txt`, `shaderpacks`), ou sur **Désélectionner** pour le réintégrer. Vous pouvez appliquer la règle à l’instance active ou en global (panel).
 
-```plaintext
-/
-├── mods/          # Vos mods Minecraft
-├── config/        # Fichiers de configuration
-└── resources/     # Ressources personnalisées
-```
+![Explorateur de fichiers Ignore](/img/v2/panel-ignore.png)
 
-### Via Plugin Azuriom
+## 4. Mods optionnels
 
-Accédez au plugin FileManager et ouvrez le dossier `data` :
+Dans **Mods optionnels**, choisissez les mods que les joueurs peuvent activer/désactiver librement dans les paramètres du launcher (avec nom, description, recommandation et image).
 
-```plaintext
-/data
-├── mods/          # Vos mods Minecraft
-├── config/        # Fichiers de configuration
-└── resources/     # Ressources personnalisées
-```
+## 5. Whitelist & Maintenance (Globale vs Par instance)
 
-::: tip ✅ Synchronisation Automatique
-Tous les fichiers placés dans ces répertoires seront automatiquement téléchargés par vos joueurs lors du lancement.
-:::
+- **Whitelist** : située dans **Instances → Whitelist** (liée à l’instance active).
+- **Maintenance par instance** : située dans **Instances → Maintenance** — bloque uniquement l’instance choisie avec message et liste de bypass (rôles/utilisateurs).
+- **Maintenance globale** : située dans **Serveur & Config → Maintenance globale** — bloque l’ensemble du launcher.
 
-## Testons le launcher 🧪
+![Maintenance par instance](/img/v2/panel-maintenance.png)
 
-Une fois arrivé ici, vous pouvez essayer de lancer le launcher en local. Exécutez dans le même terminal qu’à l’étape 2 :
+## 6. Poursuivre avec les guides avancés
 
-```bash
-npm run dev
-```
+- [UI Studio (personnalisation complète sans code)](/fr/features/ui-studio)
+- [CurseForge (mods, modpacks & mises à jour)](/fr/features/curseforge)
+- [Cloudflare R2 CDN (optimiser la bande passante)](/fr/features/cdn-r2)
+- [Auth Azuriom/Microsoft/Hybride, RBAC, A2F & Logs](/fr/features/auth-and-security)
+- [Discord Rich Presence](/fr/features/discord-rpc)
 
-Quand la configuration est validée, passez au [build et à la distribution du launcher](/fr/install/step5).
+Quand tout est prêt, passez à l’[Étape 5 : Compilation & Distribution](/fr/install/step5).

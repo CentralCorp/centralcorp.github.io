@@ -1,87 +1,59 @@
 ---
-title: Configurer CentralCorp Minecraft Launcher
-description: Configurez le nom, la version, le panel web, Azuriom et le repository de votre launcher Minecraft CentralCorp.
+title: "Étape 2 : Configurer le Launcher (Tauri v2)"
+description: Configurez package.json, tauri.conf.json, Cargo.toml et l’URL de votre panel ou plugin Azuriom avant de compiler CentralCorp Launcher.
 ---
 
-# Étape 2 : Configuration Globale
+# Étape 2 : Configuration du Launcher (Tauri v2)
 
 ::: info 🎯 Objectif
-Dans cette étape, nous allons configurer les paramètres de base de votre launcher dans le fichier `package.json`.
+Personnaliser l’identité de votre launcher (nom, version, icône, dépôt GitHub) et le relier à votre panel autonome ou plugin Azuriom.
 :::
 
-## Ouverture du Projet 📂
+## 1. Configurer `package.json`
 
-1. Une fois le clonage terminé, cliquez sur "Open in Visual Studio Code"
-2. Votre éditeur s'ouvrira avec la base du launcher
-
-## Configuration du package.json 🔧
-
-::: tip 📁 Fichier à modifier
-Localisez et ouvrez le fichier `package.json` dans votre éditeur.
-:::
-
-### Paramètres Principaux
+Ouvrez `package.json` à la racine du fork :
 
 ```json
 {
-  "name": "votre-launcher",          // Nom technique du launcher
-  "preductname": "Mon Launcher",     // Clé actuellement lue par le script de build
-  "version": "1.0.0",                // Version de votre launcher
-  "description": "Description...",   // Description au survol
-  "author": "Votre-Pseudo, Riptiaz/Boulldogo/Vexato/Luuxis"
-}
-```
-
-::: warning ⚠️ Important
-La version que vous définissez ici :
-- N'est **PAS** votre version de Minecraft
-- Sera utilisée pour la compilation
-- Doit suivre le format semver (X.Y.Z)
-:::
-
-::: danger ❌ Attribution
-Conservez les crédits existants et ajoutez votre nom sans retirer les auteurs d’origine, conformément à l’obligation d’attribution de la licence.
-:::
-
-### Paramètres Serveur
-
-```json
-{
-  "env": "panel",                    // panel ou azuriom
-  "settings": "https://votresite.eu/" // URL de votre panel
-}
-```
-
-::: info 💡 Type d'environnement
-- `"panel"` si vous utilisez le panel
-- `"azuriom"` si vous utilisez [le plugin Azuriom](https://market.azuriom.com/resources/163) (Payant)
-:::
-
-### Paramètres GitHub
-
-```json
-{
+  "name": "mon-serveur-launcher",
+  "productName": "Mon Serveur Launcher",
+  "version": "1.0.0",
+  "description": "Launcher officiel de Mon Serveur",
+  "author": "Votre-Pseudo, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "env": "panel",
+  "settings": "https://panel.votresite.fr/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/monpseudo/monserveur-Launcher.git"
+    "url": "git+https://github.com/VOTRE-PSEUDO/CentralCorp-Launcher.git"
   }
 }
 ```
 
-::: warning ⚠️ Obligatoire
-Remplacez l'URL par celle de votre FORK. Cela est obligatoire pour la compilation et l'auto-update.
+### Choix de `env`
+
+- `"panel"` : si vous utilisez **[CentralCorp Panel v2](https://github.com/CentralCorp/centralpanel-v2)**.
+- `"azuriom"` : si vous utilisez **[le plugin Azuriom](https://market.azuriom.com/resources/163)** (sans plugin API externe). `settings` doit alors pointer vers l’URL racine de votre site Azuriom (ex. `https://votresite.fr/`).
+
+::: danger ❌ Attribution obligatoire
+Conservez les crédits d’origine dans `author` et ajoutez votre nom à côté, conformément à la licence CC BY-NC 4.0 du launcher.
 :::
 
-## Installation des Dépendances 📦
+## 2. Configurer `src-tauri/tauri.conf.json` et `src-tauri/Cargo.toml`
 
-Ouvrez un terminal dans VS Code et exécutez :
+Gardez le numéro de version synchronisé dans les trois fichiers :
+
+- `package.json` → `"version": "1.0.0"`
+- `src-tauri/Cargo.toml` → `version = "1.0.0"`
+- `src-tauri/tauri.conf.json` → `"version": "1.0.0"`, `"productName": "Mon Serveur Launcher"`, `"identifier": "fr.votresite.launcher"` et `bundle.windows.wix.version: "1.0.0.0"`.
+
+## 3. Remplacer les icônes
+
+Remplacez les icônes de votre application dans `src-tauri/icons/` (`icon.ico`, `icon.icns`, `icon.png`, `32x32.png`, `128x128.png`).
+
+## 4. Tester l’interface en local *(optionnel)*
 
 ```bash
 npm install
 ```
 
-::: tip ✅ Vérification
-L'installation est réussie si vous ne voyez pas d'erreurs dans le terminal. Sinon, vérifiez votre installation de Node.js.
-:::
-
-Une fois le launcher configuré, [installez le panel web CentralCorp](/fr/install/step3) qui lui fournira ses paramètres et ses fichiers.
+Pour un build/test local complet Tauri, assurez-vous d’avoir [Rust](https://rustup.rs/) installé. Sinon, passez directement à l’[Étape 3 : Déployer le Panel ou le Plugin](/fr/install/step3) — GitHub Actions compilera les binaires pour vous à l’étape 5 !

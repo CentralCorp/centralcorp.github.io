@@ -1,85 +1,36 @@
 ---
-title: Compiler et distribuer CentralCorp Launcher
-description: Utilisez le workflow GitHub pour compiler et publier votre launcher Minecraft CentralCorp sur Windows, Linux et macOS.
+title: "Étape 5 : Compilation & Distribution (Tauri v2)"
+description: Compilez automatiquement votre launcher CentralCorp pour Windows, Linux et macOS grâce à GitHub Actions.
 ---
 
-# Étape 5 : Compilation et Distribution 🎉
+# Étape 5 : Compilation & Distribution
 
-::: info 🎯 Objectif
-Dans cette étape finale, nous allons compiler votre launcher pour la distribution et le déployer sur GitHub.
-:::
+Le launcher **CentralCorp v5** utilise **Tauri v2 + Rust** (`minecraft-rust-core`). La compilation pour Windows, Linux et macOS est **100 % automatisée** via GitHub Actions.
 
-## 📋 Liste de Préparation
+## 1. Activer GitHub Actions sur votre fork
 
-Avant de commencer, assurez-vous que :
-- ✅ Toutes vos modifications sont terminées
-- ✅ Votre version dans `package.json` est unique et à jour
-- ✅ Vous avez accès à votre repository GitHub
+1. Ouvrez votre fork sur GitHub → onglet **Actions**.
+2. Cliquez sur **I understand my workflows, go ahead and enable them**.
 
-## 🚀 Déploiement sur GitHub
+## 2. Publier une nouvelle version
 
-### 1. Configuration des Workflows
+1. Incrémentez le numéro de version dans `package.json`, `src-tauri/Cargo.toml` et `src-tauri/tauri.conf.json` (ex. `1.0.1` et `1.0.1.0` pour WiX).
+2. Créez un commit et poussez sur la branche configurée (`v2-opti`, `master` ou un tag `v*`) :
 
-```
-Repository GitHub → Onglet Actions → Activation Workflows → Prêt !
-```
-
-1. Rendez-vous sur votre repository GitHub
-2. Accédez à l'onglet "Actions"
-3. Activez les workflows proposés
-
-### 2. Processus de Publication
-
-```
-GitHub Desktop → Commit → Push → Compilation auto ✨
+```bash
+git add -A
+git commit -m "release: v1.0.1"
+git tag v1.0.1
+git push origin v2-opti --tags
 ```
 
-1. Ouvrez GitHub Desktop
-2. Créez un nouveau commit avec un message descriptif (ex: "Mise à jour v1.0.1")
-3. Cliquez sur "Commit"
-4. Poussez vos modifications avec "Push to origin"
+3. Le workflow [`Launcher Build`](https://github.com/CentralCorp/CentralCorp-Launcher/actions) compile en parallèle sur :
+   - `windows-latest` → installateurs `.exe` (NSIS) et `.msi` (WiX)
+   - `ubuntu-22.04` → `.AppImage` et `.deb`
+   - `macos-15-intel` → build universel `.dmg` (Apple Silicon + Intel)
 
-### 3. Récupération des Fichiers
+## 3. Auto-mise à jour & support
 
-| Système | Format | Description |
-|---------|--------|-------------|
-| Windows | `.exe` | Installateur Windows |
-| Linux | `.AppImage` | Application portable Linux |
-| macOS | `.dmg` | Image disque macOS |
-| macOS | `.zip` | Archive de l’application macOS |
-
-## 🆘 Support
-
-::: warning ⚠️ Étapes de Dépannage
-- Consultez la documentation complète
-- Rejoignez notre serveur Discord pour obtenir de l'aide
-- Vérifiez les logs de compilation dans l'onglet "Actions" de GitHub
-:::
-
-::: tip 💡 Conseil Pro
-Vérifiez régulièrement les logs de compilation dans l'onglet "Actions" de GitHub pour identifier rapidement tout problème potentiel.
-:::
-
-::: info 🎉 Félicitations !
-Votre launcher est maintenant prêt à être distribué. Merci d'avoir suivi ce guide !
-:::
-
-Pour administrer sa configuration après déploiement, revenez au [Minecraft Launcher Panel](/fr/minecraft-launcher-panel).
-
----
-
-<div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
-
-<a href="https://centralcorp.github.io" style="flex: 1; min-width: 200px; padding: 1rem; border: 1px solid var(--vp-c-divider); border-radius: 8px; text-decoration: none; color: inherit;">
-📚 <strong>Documentation</strong><br>
-<small>Consultez notre documentation complète</small>
-</a>
-
-<a href="https://discord.gg/VCmNXHvf77" style="flex: 1; min-width: 200px; padding: 1rem; border: 1px solid var(--vp-c-divider); border-radius: 8px; text-decoration: none; color: inherit;">
-💬 <strong>Support Discord</strong><br>
-<small>Assistance en temps réel</small>
-</a>
-
-</div>
-
-*Pour toute question supplémentaire, n'hésitez pas à nous contacter sur notre serveur Discord.*
+- Les releases GitHub publiées sur votre fork alimentent automatiquement la détection de mise à jour du launcher.
+- Pour vérifier l’état de vos builds, consultez l’onglet **Actions** de votre fork.
+- Besoin d’aide ? Rejoignez le [Discord CentralCorp](https://discord.gg/VCmNXHvf77).

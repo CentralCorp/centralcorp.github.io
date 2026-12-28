@@ -1,34 +1,28 @@
 ---
-title: CentralCorp Minecraft Launcher Preview
-description: Preview the CentralCorp Minecraft launcher interface, Azuriom accounts, player skins and optional mod selection.
+title: CentralCorp Launcher Preview
+description: Preview the Tauri v2 CentralCorp Minecraft Launcher screens — Home, Hybrid Login, Accounts, 3D Skin, Optional Mods, and Anonymized Logs.
 ---
 
 # Launcher Preview
 
-Discover the different features of the CentralCorp Launcher through these screenshots.
+Explore the **CentralCorp Launcher** screens (Tauri v2 & Rust). **Every screen is 100% customizable without code** in [UI Studio](/en/features/ui-studio).
 
 ## 1. Home Screen
+![CentralCorp Launcher Home](/img/v2/launcher-home.png)
 
-The main launcher interface with a modern and intuitive design.
+## 2. Login (Azuriom, Microsoft or Hybrid)
+Dynamically adapts to your configured authentication mode (`azuriom`, `microsoft`, or `both`/hybrid). *Forgot password* and *No account?* links resolve automatically from your Azuriom site URL.
+![CentralCorp Launcher Hybrid Login](/img/v2/launcher-login.png)
 
-![CentralCorp Minecraft Launcher home screen](/img/image.png)
+## 3. Multi-Account Management
+![CentralCorp Launcher Accounts](/img/v2/launcher-accounts.png)
 
-## 2. Accounts Page
+## 4. 3D Skin Viewer & Official Capes
+![CentralCorp Launcher 3D Skin](/img/v2/launcher-skin.png)
 
-Easily manage your Minecraft accounts.
+## 5. Optional Mods
+![CentralCorp Launcher Optional Mods](/img/v2/launcher-mods.png)
 
-![Azuriom account management in CentralCorp Launcher](/img/image2.png)
-
-## 3. Skin Changer
-
-View your skin in 3D with the integrated Skin3D viewer.
-
-![Player skin preview in CentralCorp Launcher](/img/image3.png)
-
-## 4. Optional Mods
-
-Enable or disable optional mods according to your preferences.
-
-![Optional mod selection in CentralCorp Launcher](/img/image4.png)
-
-To manage these features from the web, explore the [CentralCorp Minecraft Launcher Panel](/en/minecraft-launcher-panel), then follow the [installation guide](/en/install/prerequis).
+## 6. Anonymized Logs & Support ID
+Players can inspect launcher and Minecraft logs (tokens, UUIDs, usernames, emails, IPs, and local paths masked automatically) and send them to your panel/plugin in one click to receive a unique `CC-XXXX-XXXX` support ID.
+![CentralCorp Launcher Logs Tab](/img/v2/launcher-logs.png)

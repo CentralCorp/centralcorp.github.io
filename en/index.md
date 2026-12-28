@@ -1,147 +1,94 @@
 ---
 layout: home
-title: CentralCorp — Minecraft Launcher, Web Panel & Installer
+title: CentralCorp — Tauri v2 Minecraft Launcher, Web Panel & Azuriom Plugin
 titleTemplate: false
-description: CentralCorp brings together a customizable Minecraft launcher, a self-hosted web panel, an installer and the documentation needed to manage your infrastructure.
+description: Build, customize, and manage a multi-instance Minecraft launcher powered by Tauri v2 + Rust, Azuriom/Microsoft/Hybrid authentication, UI Studio, CurseForge, and Cloudflare R2 CDN.
 
 hero:
   name: CentralCorp
   text: Your launcher. Your panel. Your infrastructure.
-  tagline: Build, customize and manage your Minecraft launcher with a complete ecosystem you control.
+  tagline: A complete Tauri v2 + Rust Minecraft ecosystem managed from a self-hosted web panel or directly inside the Azuriom plugin.
   actions:
     - theme: brand
       text: Install CentralCorp
       link: /en/install/prerequis
     - theme: alt
-      text: View the Launcher
+      text: Launcher Preview
       link: /en/preview
     - theme: alt
-      text: Explore the Panel
+      text: Panel vs Plugin
       link: /en/minecraft-launcher-panel
 
 features:
-  - title: CentralCorp Launcher
-    details: Configure the interface, Minecraft version, memory, files and player launch experience.
+  - title: Tauri v2 + Rust Launcher
+    details: Fast and lightweight, multi-instance, Vanilla, Forge, Fabric, LegacyFabric, NeoForge & Quilt, embedded Java, and cross-OS auto-updates.
     link: /en/preview
-    linkText: View the launcher
-  - title: CentralCorp Panel
-    details: Manage the launcher configuration from a web panel deployed on your own hosting.
-    link: /en/minecraft-launcher-panel
-    linkText: Explore the panel
-  - title: CentralCorp Installer
-    details: Check requirements, install the panel, configure the launcher and build distributions.
-    link: /en/install/prerequis
-    linkText: Get started
-  - title: CentralCorp documentation
-    details: Follow the guides to prepare, configure, install and build every component in the ecosystem.
-    link: /en/install/step1
-    linkText: Read the guides
+    linkText: View preview
+  - title: Azuriom, Microsoft & Hybrid Auth
+    details: Pick Azuriom, Microsoft (Entra ID), or Hybrid mode. Whitelist plus Global and per-instance maintenance included.
+    link: /en/features/auth-and-security
+    linkText: Auth & Security
+  - title: UI Studio (Canva-like)
+    details: Customize every screen, button, Lucide icon, font, color, language, and static page with live 1:1 preview and JSON preset export/import.
+    link: /en/features/ui-studio
+    linkText: Explore UI Studio
+  - title: CurseForge & Cloudflare R2 CDN
+    details: Install mods and modpacks with version selection, Murmur2 reconciliation, one-click updates, and differential R2 sync.
+    link: /en/features/cdn-r2
+    linkText: Setup R2 & CurseForge
 ---
 
-## The CentralCorp ecosystem
+## The CentralCorp Ecosystem
 
-CentralCorp brings together four complementary components for building, deploying and managing a Minecraft launcher on infrastructure you control.
+CentralCorp brings together **five complementary components** to deploy, customize, and operate a Minecraft launcher while keeping full control over your data and bandwidth.
 
 <div class="ecosystem-grid">
   <a class="ecosystem-card" href="/en/preview">
-    <img src="/img/image.png" alt="CentralCorp Launcher interface">
-    <span><strong>CentralCorp Launcher</strong><small>The desktop application used by players to synchronize files and start Minecraft.</small></span>
+    <img src="/img/v2/launcher-home.png" alt="CentralCorp Launcher Interface">
+    <span><strong>CentralCorp Launcher</strong><small>Tauri v2 + Rust desktop app (Windows, Linux, macOS) powered by <code>minecraft-rust-core</code>.</small></span>
   </a>
   <a class="ecosystem-card" href="/en/minecraft-launcher-panel">
-    <img src="/img/config.png" alt="CentralCorp Panel configuration">
-    <span><strong>CentralCorp Panel</strong><small>The web component that centralizes and publishes the configuration consumed by the launcher.</small></span>
+    <img src="/img/v2/panel-dashboard.png" alt="CentralCorp Panel v2">
+    <span><strong>CentralCorp Panel v2</strong><small>Self-hosted Laravel 11 panel with RBAC, TOTP 2FA, audit logs, news, and Microsoft player API.</small></span>
   </a>
-  <a class="ecosystem-card" href="/en/install/prerequis">
+  <a class="ecosystem-card" href="/en/features/ui-studio">
+    <img src="/img/v2/panel-ui-studio.png" alt="CentralCorp UI Studio">
+    <span><strong>UI Studio 1:1</strong><small>No-code visual editor with pixel-accurate live preview, 5-language overrides, and JSON presets.</small></span>
+  </a>
+  <a class="ecosystem-card" href="/en/install/step3">
     <img src="/img/installer.png" alt="CentralCorp Installer">
-    <span><strong>CentralCorp Installer</strong><small>The tool that checks hosting before deploying a compatible panel release.</small></span>
-  </a>
-  <a class="ecosystem-card" href="/en/install/step1">
-    <img src="/icon-512.png" alt="CentralCorp documentation">
-    <span><strong>CentralCorp documentation</strong><small>The preparation, installation, configuration and build guides for the ecosystem.</small></span>
+    <span><strong>Installer &amp; Azuriom Plugin</strong><small>Deploy the standalone panel via Installer or integrate directly into Azuriom 1.1+.</small></span>
   </a>
 </div>
 
-## Your Minecraft launcher, under your control
+## Two Deployment Modes
 
-CentralCorp is an ecosystem for teams that want to create and distribute a **custom Minecraft launcher** while controlling its deployment. The Electron launcher is the player-facing application. Its name, colors, game directory, memory, server and several interface elements can be configured.
+| Feature | Standalone Panel (`centralpanel-v2`) | Azuriom Plugin (`centralcorp-panel-plugin`) |
+|---|---|---|
+| Hosting | Dedicated PHP 8.2+ hosting or subdomain | Inside your Azuriom 1.1+ website |
+| Player Authentication | Azuriom (`API-extender`), Microsoft, or Hybrid | Native Azuriom (no API plugin needed), Microsoft, or Hybrid |
+| Multi-Instances, Loaders, Optional Mods | ✅ Included | ✅ Included |
+| CurseForge Manager (mods &amp; modpacks) | ✅ Included | ✅ Included |
+| Cloudflare R2 CDN (differential sync) | ✅ Included | ✅ Included |
+| UI Studio 1:1 &amp; 5 Languages | ✅ Included | ✅ Included |
+| Interactive `Ignore` File Explorer | ✅ Included | ✅ Included |
+| Anonymized Crash Logs (`CC-XXXX-XXXX`) | ✅ Included | ✅ Included |
+| RBAC, 2FA (TOTP) &amp; Audit Logs | ✅ Panel only | Handled natively by Azuriom |
+| Built-in News &amp; Player Bearer API | ✅ Panel only | Handled natively by Azuriom |
 
-[Preview CentralCorp Launcher](/en/preview) or browse the [available launcher source code](https://github.com/CentralCorp/CentralCorp-Launcher).
+[Read the full Panel vs Azuriom Plugin comparison](/en/minecraft-launcher-panel).
 
-## CentralCorp Panel: manage your launcher from the web
+## Quick Guides
 
-CentralCorp Panel is a **Minecraft launcher management panel** built with Laravel. It provides the configuration consumed by the launcher: Minecraft and loader versions, files, optional mods, maintenance settings, access lists, the default server, UI settings and rich presence.
+1. [Prerequisites](/en/install/prerequis) · 2. [Fork &amp; Configure Launcher](/en/install/step1) · 3. [Deploy Panel or Plugin](/en/install/step3)
+4. [UI Studio](/en/features/ui-studio) · 5. [CurseForge](/en/features/curseforge) · 6. [Cloudflare R2 CDN](/en/features/cdn-r2)
+7. [Auth, RBAC, 2FA &amp; Logs](/en/features/auth-and-security) · 8. [Discord Rich Presence](/en/features/discord-rpc)
 
-[Learn how the Minecraft Launcher Panel works](/en/minecraft-launcher-panel).
+## Official Links
 
-## Azuriom integration
-
-CentralCorp uses Azuriom authentication. The panel connects to an Azuriom website with its URL and an API key to synchronize server, role and user data used by the launcher. The launcher can also be configured to use the CentralCorp Azuriom plugin directly.
-
-This integration targets offline-mode Minecraft server setups connected to Azuriom. Microsoft online-mode servers are not supported by the launcher.
-
-## Forge, Fabric and Minecraft versions
-
-Administrators select the Minecraft version and loader in the panel. Forge and Fabric are supported, including Forge build lookup and Fabric loader version lookup. The current code also accepts LegacyFabric, NeoForge and Quilt.
-
-## Manage mods and files
-
-The panel file manager supplies the manifest downloaded by the launcher. Administrators can organize mods, configuration and resources, exclude selected folders from verification, and mark mods as optional with a name, description, recommendation and image.
-
-[Configure launcher files and mods](/en/install/step4).
-
-## Automated builds and updates
-
-The launcher repository includes a GitHub workflow that creates a release and builds Windows, Linux and macOS packages after a push to the configured branch. The app uses Electron updates, while the web panel has its own release-based update flow.
-
-[Build and distribute the launcher](/en/install/step5).
-
-## Self-hosted software without a CentralCorp subscription
-
-CentralCorp repositories can be downloaded without a recurring CentralCorp software subscription. Hosting is still required for Azuriom and the standalone panel, and third-party services or plugins may have their own costs.
-
-Licensing differs by component. The launcher uses CC BY-NC 4.0 and restricts commercial use, the panel uses CC0, and the installer uses MIT. Review the relevant repository license before deploying the software.
-
-The [free Minecraft launcher panel guide](/en/free-minecraft-launcher-panel) explains this scope, hosting costs and licensing in more detail.
-
-## Keep control of your infrastructure
-
-The panel is self-hosted. You choose the web server, database, domain, file storage and deployment process, keeping control of the launcher configuration and delivery infrastructure.
-
-## Install the CentralCorp ecosystem
-
-The [CentralCorp Installer](https://github.com/CentralCorp/Installer) checks PHP, required extensions, write permissions and URL rewriting before downloading the latest compatible panel release. The documentation then guides launcher configuration and builds.
-
-[Start with the CentralCorp prerequisites](/en/install/prerequis).
-
-## From deployment to launch
-
-1. **Documentation** covers installation, configuration and builds.
-2. **Launcher** authenticates through Azuriom, synchronizes files and starts Minecraft.
-3. **Panel** is the self-hosted administration interface for launcher settings.
-4. **Installer** checks the hosting environment and deploys the panel release.
-
-## Frequently asked questions
-
-### What is a Minecraft Launcher Panel?
-
-It is a web administration interface that supplies a Minecraft launcher with its configuration, files and runtime settings. CentralCorp Panel runs on hosting you control.
-
-### Is CentralCorp free?
-
-CentralCorp does not require a recurring software subscription. Hosting and third-party services may still cost money, and the launcher's non-commercial license must be respected.
-
-### Does CentralCorp work with Azuriom?
-
-Yes. Launcher authentication and several panel data flows rely on Azuriom and its API.
-
-### Are Forge and Fabric supported?
-
-Yes. The panel configures Forge or Fabric and sends that configuration to the launcher.
-
-### Can the panel manage mods?
-
-Yes. It manages game files and lets administrators identify mods that players may enable or disable in the launcher.
-
-### Is the source code available?
-
-Yes. The [Launcher](https://github.com/CentralCorp/CentralCorp-Launcher), [Panel](https://github.com/CentralCorp/centralpanel-v2) and [Installer](https://github.com/CentralCorp/Installer) repositories are public, under different licenses.
+- **Launcher**: [CentralCorp/CentralCorp-Launcher](https://github.com/CentralCorp/CentralCorp-Launcher) (CC BY-NC 4.0)
+- **Standalone Panel**: [CentralCorp/centralpanel-v2](https://github.com/CentralCorp/centralpanel-v2) (CC0)
+- **Azuriom Plugin**: [CentralCorp/centralcorp-panel-plugin](https://github.com/CentralCorp/centralcorp-panel-plugin) · [Azuriom Market](https://market.azuriom.com/resources/163)
+- **Installer**: [Installer Releases](https://github.com/CentralCorp/Installer/releases/latest) (MIT)
+- **Rust Core**: [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core)
+- **Discord**: [Join CentralCorp Discord](https://discord.gg/VCmNXHvf77)

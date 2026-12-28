@@ -1,21 +1,20 @@
 ---
-title: CentralCorp Launcher installation prerequisites
-description: Prepare Git, Node.js, an editor and compatible hosting before installing CentralCorp Minecraft Launcher and its web panel.
+title: Prerequisites to Install CentralCorp
+description: Tools and hosting needed for the Tauri v2 launcher, Laravel 11 panel, or Azuriom plugin.
 ---
 
 # Prerequisites
 
-Before starting to work on your launcher, make sure you have installed the following software:
+| Tool | Purpose | Link |
+|---|---|---|
+| **Git** | Version control &amp; fork | [Download Git](https://git-scm.com/downloads) |
+| **GitHub Desktop** *(optional)* | Git GUI | [Download](https://desktop.github.com/) |
+| **Visual Studio Code** | Edit config JSON files | [Download VS Code](https://code.visualstudio.com/) |
+| **Node.js (20/22 LTS)** | Utility scripts &amp; preview | [Download Node.js](https://nodejs.org/) |
+| **Rust (`rustup`)** *(optional locally)* | Only needed for local builds (GitHub Actions builds all 3 OSes) | [Install Rust](https://rustup.rs/) |
 
-| Software | Description | Link |
-|----------|-------------|------|
-| **Visual Studio Code** | Powerful and lightweight code editor | [Download](https://code.visualstudio.com/) |
-| **GitHub Desktop** | Graphical interface to manage your Git repos | [Download](https://desktop.github.com/) |
-| **Git** | Distributed version control system | [Download](https://git-scm.com/downloads) |
-| **Node.js** | JavaScript runtime environment | [Download](https://nodejs.org/) |
+- **Standalone Panel (`centralpanel-v2`)**: PHP 8.2+, MySQL/MariaDB, HTTPS domain/subdomain.
+- **Azuriom Plugin (`centralcorp-panel-plugin`)**: Azuriom 1.1+ over HTTPS (optional: `filemanager`, `skin-api`).
+- **External developer portals (free)**: [Discord Developer Portal](https://discord.com/developers/applications) · [CurseForge Developer Console](https://console.curseforge.com/) · [Cloudflare R2](https://dash.cloudflare.com/) · [Microsoft Azure / Entra ID](https://portal.azure.com/).
 
-::: warning ⚠️ Important
-Make sure these tools are properly installed and configured before proceeding to the next steps.
-:::
-
-The web panel also needs hosting with PHP 8.2 or newer, a database and the extensions checked by the installer. Learn what the [Minecraft Launcher Panel](/en/minecraft-launcher-panel) does, then continue with the [launcher fork](/en/install/step1).
+Next: [Step 1 — GitHub &amp; Fork](/en/install/step1).

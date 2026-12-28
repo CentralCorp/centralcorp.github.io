@@ -1,67 +1,25 @@
 ---
-title: Configure CentralCorp Minecraft launcher panel
-description: Connect the panel to Azuriom and manage the files, mods, configuration and resources synchronized by the Minecraft launcher.
+title: "Step 4: Full Configuration"
+description: Configure multi-instances, loaders (Vanilla/Forge/Fabric/NeoForge/Quilt), Java/RAM, Ignore file explorer, optional mods, whitelist, and maintenance.
 ---
 
-# Step 4: Panel Configuration
+# Step 4: Full Configuration
 
-::: info 🎯 Prerequisites
-Make sure you have followed and completed step 3 regarding panel installation before continuing.
-:::
+1. **Instances** (*Launcher & Content → Instances*): create multiple isolated instances and switch the **active instance** from the top bar.
+![CentralCorp Instances](/img/v2/panel-instances.png)
 
-## 1. Panel Login 🔐
+2. **Loader, Vanilla, Java & RAM**: pick **Vanilla** (hides build version) or **Forge / Fabric / LegacyFabric / NeoForge / Quilt**, set **Min/Max RAM**, **Java version**, **Embedded Java**, **File verification**, and JVM/game arguments.
+![Loader & RAM Configuration](/img/v2/panel-loader.png)
 
-1. Access your panel URL
-2. Log in with your administrator credentials
+3. **File Manager & Interactive `Ignore` Explorer**: upload `mods/`, `config/`, `resourcepacks/`, `shaderpacks/` in the standalone **File Manager**. In **Ignore**, browse instance files directly and click **Select** / **Unselect** to exclude or include entries.
+![Ignore File Explorer](/img/v2/panel-ignore.png)
 
+4. **Optional Mods**: flag mods players can toggle from the launcher settings.
 
-## 2. Main Configuration 🎯
+5. **Whitelist & Maintenance**:
+   - **Whitelist**: inside **Instances → Whitelist** (per instance).
+   - **Per-instance Maintenance**: inside **Instances → Maintenance**.
+   - **Global Maintenance**: inside **Server & Config → Global Maintenance**.
+![Per-instance Maintenance](/img/v2/panel-maintenance.png)
 
-### Azuriom Site URL
-![Azuriom configuration in CentralCorp Panel](/img/config.png)
-::: warning ⚠️ Important Format
-The URL must be entered **without** trailing slash:
-- ✅ `https://yoursite.com`
-- ❌ `https://yoursite.com/`
-
-The API Key can be retrieved from your Azuriom site in the `API-extender` plugin.
-:::
-
-## 4. File Management 📁
-
-### Via Panel
-
-Access the panel file manager:
-![CentralCorp file manager for Minecraft launcher files](/img/fileman.png)
-
-```plaintext
-/
-├── mods/          # Your Minecraft mods
-├── config/        # Configuration files
-└── resources/     # Custom resources
-```
-
-### Via Azuriom Plugin
-
-Access the FileManager plugin and open the `data` folder:
-
-```plaintext
-/data
-├── mods/          # Your Minecraft mods
-├── config/        # Configuration files
-└── resources/     # Custom resources
-```
-
-::: tip ✅ Automatic Sync
-All files placed in these directories will be automatically downloaded by your players when launching.
-:::
-
-## Let's Test the Launcher 🧪
-
-Once you're here, you can try launching the launcher locally, run in the same terminal as step 2:
-
-```bash
-npm run dev
-```
-
-After validating the configuration, continue with the [launcher build and distribution guide](/en/install/step5).
+Next: [UI Studio](/en/features/ui-studio) · [CurseForge](/en/features/curseforge) · [Cloudflare R2](/en/features/cdn-r2) · [Step 5 — Build](/en/install/step5).
