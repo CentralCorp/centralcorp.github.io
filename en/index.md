@@ -90,5 +90,5 @@ CentralCorp brings together **five complementary components** to deploy, customi
 - **Standalone Panel**: [CentralCorp/centralpanel-v2](https://github.com/CentralCorp/centralpanel-v2) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
 - **Azuriom Plugin** *(private)*: exclusively on [Azuriom Market](https://market.azuriom.com/resources/163) (**€3.99**)
 - **Installer**: [Installer Releases](https://github.com/CentralCorp/Installer/releases/latest) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), upstream Azuriom base under MIT)
-- **Rust Core**: [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core) (Luuxis License v1.0 — source-available, non-commercial)
+- **Rust Core**: [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
 - **Discord**: [Join CentralCorp Discord](https://discord.gg/VCmNXHvf77)

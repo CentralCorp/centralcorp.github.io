@@ -63,5 +63,5 @@ features:
 - **Panel**: [CentralCorp/centralpanel-v2](https://github.com/CentralCorp/centralpanel-v2) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
 - **Плагин Azuriom** *(приватный)*: доступен только на [Azuriom Market](https://market.azuriom.com/resources/163) (**3,99€**)
 - **Installer**: [Installer Releases](https://github.com/CentralCorp/Installer/releases/latest) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), исходная база Azuriom под MIT)
-- **Rust Core**: [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core) (Luuxis License v1.0 — source-available, некоммерческая)
+- **Rust Core**: [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
 - **Discord**: [CentralCorp Discord](https://discord.gg/VCmNXHvf77)
