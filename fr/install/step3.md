@@ -26,7 +26,7 @@ Activez l’**A2F (Google/Microsoft Authenticator)** dans votre profil panel jus
 
 ## Option B : Plugin Azuriom (`centralcorp-panel-plugin`)
 
-1. Installez le plugin depuis l’[Azuriom Market](https://market.azuriom.com/resources/163) (ou déposez l’archive release de [centralcorp-panel-plugin](https://github.com/CentralCorp/centralcorp-panel-plugin) dans `plugins/centralcorp`).
+1. Achetez et téléchargez le plugin (privé, **3,99€**) exclusivement sur l’[Azuriom Market](https://market.azuriom.com/resources/163), puis installez-le dans `plugins/centralcorp`.
 2. Activez-le dans **Admin → Plugins** sur votre site **Azuriom 1.1+**.
 3. Aucun plugin `API-extender` n’est nécessaire : le plugin utilise directement l’authentification, les rôles, la monnaie, les serveurs et la maintenance d’Azuriom.
 4. *(Optionnel)* Installez les plugins Azuriom `filemanager` et `skin-api` pour enrichir la gestion des fichiers et des skins.

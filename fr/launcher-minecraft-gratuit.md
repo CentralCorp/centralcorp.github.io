@@ -11,11 +11,12 @@ Les dépôts officiels de **CentralCorp** sont téléchargeables gratuitement, s
 
 | Composant | Dépôt | Licence | Coût logiciel |
 |---|---|---|---|
-| **CentralCorp Launcher** | [GitHub](https://github.com/CentralCorp/CentralCorp-Launcher) | CC BY-NC 4.0 *(non commercial)* | Gratuit |
-| **CentralCorp Panel v2** | [GitHub](https://github.com/CentralCorp/centralpanel-v2) | CC0 | Gratuit |
-| **CentralCorp Installer** | [GitHub](https://github.com/CentralCorp/Installer) | MIT | Gratuit |
-| **minecraft-rust-core** | [GitHub](https://github.com/CentralCorp/minecraft-rust-core) | Open-source | Gratuit |
-| **Plugin Azuriom CentralCorp** | [Azuriom Market](https://market.azuriom.com/resources/163) | Propriétaire / payant | Voir fiche Market |
+| **CentralCorp Launcher** | [GitHub](https://github.com/CentralCorp/CentralCorp-Launcher) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) *(source-available, non commercial)* | Gratuit |
+| **CentralCorp Panel v2** | [GitHub](https://github.com/CentralCorp/centralpanel-v2) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) *(source-available, non commercial)* | Gratuit |
+| **CentralCorp Installer** | [GitHub](https://github.com/CentralCorp/Installer) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) *(base Azuriom sous MIT)* | Gratuit |
+| **Documentation** | [GitHub](https://github.com/CentralCorp/centralcorp.github.io) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) | Gratuit |
+| **minecraft-rust-core** | [GitHub](https://github.com/CentralCorp/minecraft-rust-core) | Luuxis License v1.0 *(source-available, non commercial)* | Gratuit |
+| **Plugin Azuriom CentralCorp** *(privé)* | [Azuriom Market](https://market.azuriom.com/resources/163) | Propriétaire *(dépôt privé)* | **3,99€** |
 
 ## Coûts externes éventuels à anticiper
 

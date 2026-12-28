@@ -8,7 +8,7 @@ description: Compare CentralCorp Panel v2 (Laravel 11) and Azuriom Plugin v2.1 t
 **CentralCorp** ships two compatible backends sharing the exact same launcher API and 5 languages (`FR`, `EN`, `ES`, `DE`, `RU`):
 
 - **[CentralCorp Panel v2](https://github.com/CentralCorp/centralpanel-v2)** — standalone Laravel 11 panel deployed via [Installer](/en/install/step3).
-- **[CentralCorp Panel Plugin](https://github.com/CentralCorp/centralcorp-panel-plugin)** — native **Azuriom 1.1+** plugin ([Azuriom Market](https://market.azuriom.com/resources/163)), **zero external API plugin required**.
+- **CentralCorp Panel Plugin** — **private paid (€3.99)** native **Azuriom 1.1+** plugin, exclusively on [Azuriom Market](https://market.azuriom.com/resources/163), **zero external API plugin required**.
 
 ## Full Comparison
 

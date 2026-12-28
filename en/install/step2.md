@@ -25,7 +25,7 @@ description: Configure package.json, tauri.conf.json, Cargo.toml, icons, and bac
 
 - `"env": "panel"` for [CentralCorp Panel v2](https://github.com/CentralCorp/centralpanel-v2).
 - `"env": "azuriom"` for the [Azuriom Plugin](https://market.azuriom.com/resources/163) (point `settings` to your Azuriom site root).
-- Keep the original author credits in `author` per the CC BY-NC 4.0 license.
+- Keep the original author credits in `author` per the [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) license (commercial use or resale requires written permission).
 
 ## 2. Sync version in `src-tauri/Cargo.toml` & `src-tauri/tauri.conf.json`
 

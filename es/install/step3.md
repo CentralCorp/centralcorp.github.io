@@ -14,7 +14,7 @@ description: Instala CentralCorp Panel v2 con el Installer automático o el plug
 ![Crear Admin](/img/admincr.png)
 
 ## Opción B: Plugin Azuriom (`centralcorp-panel-plugin`)
-1. Instálalo desde [Azuriom Market](https://market.azuriom.com/resources/163) (o en `plugins/centralcorp`).
+1. Cómpralo y descárgalo (privado, **3,99€**) exclusivamente desde [Azuriom Market](https://market.azuriom.com/resources/163) e instálalo en `plugins/centralcorp`.
 2. Actívalo en **Admin → Plugins** sobre **Azuriom 1.1+**. Sin `API-extender`.
 
 Siguiente: [Paso 4 — Configuración](/es/install/step4).

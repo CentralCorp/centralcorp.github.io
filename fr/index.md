@@ -91,11 +91,11 @@ CentralCorp réunit **cinq briques complémentaires** pour déployer, personnali
 
 ## Ressources officielles
 
-- **Launcher** : [CentralCorp/CentralCorp-Launcher](https://github.com/CentralCorp/CentralCorp-Launcher) (licence CC BY-NC 4.0)
-- **Panel autonome** : [CentralCorp/centralpanel-v2](https://github.com/CentralCorp/centralpanel-v2) (licence CC0)
-- **Plugin Azuriom** : [CentralCorp/centralcorp-panel-plugin](https://github.com/CentralCorp/centralcorp-panel-plugin) · [Azuriom Market](https://market.azuriom.com/resources/163)
-- **Installer** : [Releases Installer](https://github.com/CentralCorp/Installer/releases/latest) (licence MIT)
-- **Cœur Rust** : [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core)
+- **Launcher** : [CentralCorp/CentralCorp-Launcher](https://github.com/CentralCorp/CentralCorp-Launcher) (licence [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
+- **Panel autonome** : [CentralCorp/centralpanel-v2](https://github.com/CentralCorp/centralpanel-v2) (licence [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0))
+- **Plugin Azuriom** *(privé)* : disponible uniquement sur [Azuriom Market](https://market.azuriom.com/resources/163) (**3,99€**)
+- **Installer** : [Releases Installer](https://github.com/CentralCorp/Installer/releases/latest) (licence [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), base Azuriom sous MIT)
+- **Cœur Rust** : [CentralCorp/minecraft-rust-core](https://github.com/CentralCorp/minecraft-rust-core) (Luuxis License v1.0 — source-available, non commercial)
 - **Support Discord** : [Rejoindre le Discord CentralCorp](https://discord.gg/VCmNXHvf77)
 
 Pour en savoir plus sur les coûts et licences, consultez la page [launcher Minecraft gratuit avec panel web](/fr/launcher-minecraft-gratuit).

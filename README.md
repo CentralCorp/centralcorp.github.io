@@ -4,42 +4,33 @@
 
 # CentralCorp Website and Documentation
 
-This repository contains the official CentralCorp website and the French and English documentation for the CentralCorp Minecraft launcher ecosystem. It combines product pages with practical guides for the launcher, self-hosted web panel and installer.
+This repository contains the official CentralCorp website and documentation in 5 languages (FR, EN, ES, DE, RU) for the CentralCorp Minecraft launcher ecosystem (Tauri v2 + Rust, self-hosted Laravel panel, Azuriom plugin, and installer).
 
 [![Deploy VitePress](https://github.com/CentralCorp/centralcorp.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/CentralCorp/centralcorp.github.io/actions/workflows/deploy.yml)
 [![Website](https://img.shields.io/badge/website-centralcorp.github.io-0ea5e9.svg)](https://centralcorp.github.io/)
 [![VitePress](https://img.shields.io/badge/docs-VitePress-646cff.svg)](https://vitepress.dev/)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-3451b2.svg)](LICENSE)
 
-**[Open the CentralCorp website](https://centralcorp.github.io/)** · **[CentralCorp Panel](https://centralcorp.github.io/en/minecraft-launcher-panel)** · **[Installation](https://centralcorp.github.io/en/install/prerequis)** · **[Launcher preview](https://centralcorp.github.io/en/preview)**
+**[Open the CentralCorp website](https://centralcorp.github.io/)** · **[Panel vs Plugin](https://centralcorp.github.io/en/minecraft-launcher-panel)** · **[Installation](https://centralcorp.github.io/en/install/prerequis)** · **[Launcher preview](https://centralcorp.github.io/en/preview)**
 
 ## CentralCorp at a glance
 
 | Minecraft launcher | Web panel | Installer |
 | --- | --- | --- |
-| ![CentralCorp Minecraft Launcher home screen](public/img/image.png) | ![CentralCorp Minecraft Launcher Panel configuration](public/img/config.png) | ![CentralCorp Installer deployment screen](public/img/installer.png) |
+| ![CentralCorp Minecraft Launcher home screen](public/img/v2/launcher-home.png) | ![CentralCorp Panel v2 dashboard](public/img/v2/panel-dashboard.png) | ![CentralCorp Installer deployment screen](public/img/installer.png) |
 
 ## Documentation scope
 
-- understand how CentralCorp Launcher, CentralCorp Panel, CentralCorp Installer and the documentation work together;
-- prepare a development environment and compatible web hosting;
-- configure the launcher repository and its Azuriom or standalone panel environment;
-- install and configure the CentralCorp web panel;
-- manage launcher files and optional mods;
-- build Windows, Linux and macOS launcher packages.
-
-The launcher is designed for Azuriom authentication and offline-mode Minecraft servers. It does not support Microsoft online-mode servers.
-
-## Main pages
-
-- [French product homepage](https://centralcorp.github.io/fr/)
-- [Minecraft Launcher Panel guide](https://centralcorp.github.io/fr/minecraft-launcher-panel)
-- [English Minecraft Launcher Panel guide](https://centralcorp.github.io/en/minecraft-launcher-panel)
-- [Installation prerequisites](https://centralcorp.github.io/fr/install/prerequis)
-- [Launcher preview](https://centralcorp.github.io/fr/preview)
+- Launcher **Tauri v2 + Rust** (`minecraft-rust-core`), multi-instances, Vanilla / Forge / Fabric / LegacyFabric / NeoForge / Quilt;
+- Authentication: **Azuriom**, **Microsoft (Entra ID)**, and **Hybrid**;
+- **UI Studio 1:1** (no-code visual editor, 5 languages, presets JSON, static pages);
+- **CurseForge Manager** (version selector, chunked modpacks, Murmur2 reconciliation);
+- **Cloudflare R2 CDN** (differential sync, parallel upload/prune with progress bar);
+- **Panel RBAC, 2FA (TOTP), Audit Logs**, and **anonymized Player Crash Logs** (`CC-XXXX-XXXX`);
+- **Discord Rich Presence** (global & per-instance);
+- Standalone **Panel v2** vs private paid **Azuriom Plugin** (exclusively on [Azuriom Market](https://market.azuriom.com/resources/163) — 3.99€).
 
 ## Local development
-
-The site uses [VitePress](https://vitepress.dev/) with French and English locales.
 
 ```bash
 npm install
@@ -52,13 +43,14 @@ Build the production site with:
 npm run docs:build
 ```
 
-The VitePress configuration generates the sitemap, canonical URLs, social metadata and language alternates. Static public assets, including `robots.txt`, live in `public/`.
-
 ## CentralCorp ecosystem
 
 - [Documentation and website](https://github.com/CentralCorp/centralcorp.github.io) — this product site and its guides
 - [CentralCorp Launcher](https://github.com/CentralCorp/CentralCorp-Launcher) — customizable player application
-- [CentralCorp Panel](https://github.com/CentralCorp/centralpanel-v2) — self-hosted Minecraft Launcher Panel
+- [CentralCorp Panel v2](https://github.com/CentralCorp/centralpanel-v2) — self-hosted Minecraft Launcher Panel
 - [CentralCorp Installer](https://github.com/CentralCorp/Installer) — hosting checks and panel deployment
+- [CentralCorp Azuriom Plugin](https://market.azuriom.com/resources/163) — private paid plugin (3.99€ on Azuriom Market)
 
-Each repository has its own license. This documentation repository currently does not include a license file; no reuse permission should be inferred from the licenses of the other components.
+## License
+
+This documentation repository is distributed under the [PolyForm Noncommercial License 1.0.0](LICENSE) (source-available, non-commercial use only). Commercial use or resale requires explicit written permission from CentralCorp.

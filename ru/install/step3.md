@@ -13,7 +13,7 @@ description: Разверните CentralCorp Panel v2 через Installer ил
 ![Создание администратора](/img/admincr.png)
 
 ## Вариант B: Плагин Azuriom (`centralcorp-panel-plugin`)
-1. Установите с [Azuriom Market](https://market.azuriom.com/resources/163) (или в `plugins/centralcorp`).
+1. Приобретите и скачайте плагин (приватный, **3,99€**) исключительно на [Azuriom Market](https://market.azuriom.com/resources/163), затем распакуйте в `plugins/centralcorp`.
 2. Включите в **Admin → Plugins** на **Azuriom 1.1+** (без `API-extender`).
 
 Далее: [Шаг 4 — Настройка](/ru/install/step4).

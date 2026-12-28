@@ -35,7 +35,7 @@ Ouvrez `package.json` à la racine du fork :
 - `"azuriom"` : si vous utilisez **[le plugin Azuriom](https://market.azuriom.com/resources/163)** (sans plugin API externe). `settings` doit alors pointer vers l’URL racine de votre site Azuriom (ex. `https://votresite.fr/`).
 
 ::: danger ❌ Attribution obligatoire
-Conservez les crédits d’origine dans `author` et ajoutez votre nom à côté, conformément à la licence CC BY-NC 4.0 du launcher.
+Conservez les crédits d’origine dans `author` et ajoutez votre nom à côté, conformément à la licence [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) du launcher (utilisation et redistribution commerciales interdites sans autorisation écrite).
 :::
 
 ## 2. Configurer `src-tauri/tauri.conf.json` et `src-tauri/Cargo.toml`
