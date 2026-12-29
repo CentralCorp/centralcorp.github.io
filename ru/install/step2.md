@@ -1,20 +1,27 @@
 ---
 title: "Шаг 2: Настройка лаунчера (Tauri v2)"
-description: Настройка package.json, Cargo.toml, tauri.conf.json и иконок.
+description: Настройте package.json, tauri.conf.json, Cargo.toml и URL вашей панели или плагина Azuriom перед сборкой CentralCorp Launcher.
 ---
 
-# Шаг 2: Настройка лаунчера
+# Шаг 2: Настройка лаунчера (Tauri v2)
 
-Отредактируйте `package.json`:
+::: info 🎯 Цель
+Настроить данные вашего лаунчера (название, версию, иконку, репозиторий GitHub) и подключить его к отдельной панели или плагину Azuriom.
+:::
+
+## 1. Настроить `package.json`
+
+Откройте `package.json` в корне вашего форка:
 
 ```json
 {
-  "name": "my-launcher",
-  "productName": "My Launcher",
+  "name": "moy-server-launcher",
+  "productName": "Moy Server Launcher",
   "version": "1.0.0",
+  "description": "Официальный лаунчер для Moy Server",
   "author": "Ваш-Ник, Riptiaz/Boulldogo/Vexato/Luuxis",
   "env": "panel",
-  "settings": "https://panel.example.com/",
+  "settings": "https://panel.vashsite.ru/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ВАШ-НИК/CentralCorp-Launcher.git"
@@ -22,7 +29,31 @@ description: Настройка package.json, Cargo.toml, tauri.conf.json и и�
 }
 ```
 
-- `"env": "azuriom"` для [плагина Azuriom](https://market.azuriom.com/resources/163).
-- Синхронизируйте `version` в `package.json`, `src-tauri/Cargo.toml` и `src-tauri/tauri.conf.json` (плюс `wix.version: "1.0.0.0"`).
+### Выбор `env`
 
-Далее: [Шаг 3 — Панель или плагин](/ru/install/step3).
+- `"panel"`: если вы используете **[CentralCorp Panel v2](https://github.com/CentralCorp/centralpanel-v2)**.
+- `"azuriom"`: если вы используете **[плагин Azuriom](https://market.azuriom.com/resources/163)** (без внешнего API-плагина). Тогда `settings` должен указывать на корневой URL вашего сайта Azuriom (напр. `https://vashsite.ru/`).
+
+::: danger ❌ Обязательное указание авторов
+Сохраняйте исходные кредиты в поле `author` и добавляйте своё имя рядом согласно лицензии [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) (коммерческое использование и распространение запрещены без письменного разрешения).
+:::
+
+## 2. Настроить `src-tauri/tauri.conf.json` и `src-tauri/Cargo.toml`
+
+Держите номер версии одинаковым во всех трёх файлах:
+
+- `package.json` → `"version": "1.0.0"`
+- `src-tauri/Cargo.toml` → `version = "1.0.0"`
+- `src-tauri/tauri.conf.json` → `"version": "1.0.0"`, `"productName": "Moy Server Launcher"`, `"identifier": "ru.vashsite.launcher"` и `bundle.windows.wix.version: "1.0.0.0"`.
+
+## 3. Заменить иконки
+
+Замените иконки приложения в папке `src-tauri/icons/` (`icon.ico`, `icon.icns`, `icon.png`, `32x32.png`, `128x128.png`).
+
+## 4. Протестировать интерфейс локально *(необязательно)*
+
+```bash
+npm install
+```
+
+Для полной локальной сборки Tauri требуется установленный [Rust](https://rustup.rs/). В противном случае сразу переходите к [Шагу 3: Установка панели или плагина](/ru/install/step3) — GitHub Actions сам соберёт готовые файлы на Шаге 5!

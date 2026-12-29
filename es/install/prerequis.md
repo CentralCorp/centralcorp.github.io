@@ -20,7 +20,7 @@ Antes de empezar, esto es exactamente lo que necesitas preparar. **¡No te preoc
 ## 2. Para el Panel independiente (`centralpanel-v2`)
 
 - Un alojamiento web con **PHP 8.2+** (el Installer comprueba automáticamente las extensiones estándar).
-- Una **base de datos MySQL / MariaDB** (incluida en tu alojamiento).
+- Una **base de datos SQLite** *(funciona al instante, sin configuración)* **o MySQL / MariaDB** *(no es obligatorio, pero sí recomendable para instalaciones duraderas)*.
 - Un **dominio o subdominio con HTTPS** (ej. `https://panel.tusitio.com`).
 - Acceso **FTP/SFTP** (ej. FileZilla) o el gestor de archivos de tu proveedor de hosting.
 

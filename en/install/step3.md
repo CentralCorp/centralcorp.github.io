@@ -19,12 +19,12 @@ Choose **only ONE** of the two options below:
 4. Pick your language in the top-right corner (Français, **English**, Español, Deutsch, Русский).
 5. The installer automatically checks for PHP 8.2+ and downloads the latest version of the panel.
 
-![CentralCorp Installer checking web hosting](/img/installer.png)
+![CentralCorp Installer checking web hosting](/img/v2/en/installer.webp)
 
-6. Enter your MySQL/MariaDB database credentials.
+6. Choose **SQLite** *(works out of the box)* or **MySQL / MariaDB** *(not required, recommended for long-term installations)*.
 7. Create your **first Administrator account** (it has full access permissions by default).
 
-![Administrator account creation](/img/admincr.png)
+![Administrator account creation](/img/v2/en/admincr.webp)
 
 ::: danger Don't forget security!
 Once logged in, open your profile in the top-right corner and enable **2FA (Google Authenticator or Microsoft Authenticator)**.
@@ -48,7 +48,7 @@ If your players sign in with their **Azuriom** account on the Standalone Panel, 
 ## Option B: Install the Azuriom Plugin (`centralcorp-panel-plugin`)
 
 1. Purchase and download the plugin (private, **€3.99**) exclusively on the **[Azuriom Market](https://market.azuriom.com/resources/163)**.
-2. Place the plugin folder inside `plugins/centralcorp` (or install it directly from **Admin → Plugins** in Azuriom using your Azuriom site key).
+2. Install it directly from **Admin → Plugins** in Azuriom using your Azuriom site key.
 3. Click **Enable**.
 4. **That's it!**
    - ❌ **No need** for `API-Extender` (the plugin already runs inside Azuriom).

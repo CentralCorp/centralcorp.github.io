@@ -20,7 +20,7 @@ Avant de commencer, voici exactement ce qu'il faut préparer. **Pas de panique**
 ## 2. Pour le Panel autonome (`centralpanel-v2`)
 
 - Un hébergement web avec **PHP 8.2+** (extensions standard vérifiées automatiquement par l’Installer).
-- Une **base de données MySQL / MariaDB** (fournie par votre hébergeur).
+- Une **base de données SQLite** *(fonctionne immédiatement, rien à configurer)* **ou MySQL / MariaDB** *(non obligatoire, mais recommandé pour une installation pérenne)*.
 - Un **nom de domaine ou sous-domaine en HTTPS** (ex. `https://panel.votresite.fr`).
 - Un accès **FTP/SFTP** (ex. FileZilla) ou le gestionnaire de fichiers de votre hébergeur.
 

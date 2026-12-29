@@ -20,7 +20,7 @@ Bevor du loslegst, siehst du hier genau, was du vorbereiten solltest. **Keine So
 ## 2. Für das eigenständige Panel (`centralpanel-v2`)
 
 - Ein Webhosting mit **PHP 8.2+** (Standard-Erweiterungen werden automatisch vom Installer geprüft).
-- Eine **MySQL- / MariaDB-Datenbank** (bereitgestellt von deinem Hoster).
+- Eine **SQLite-Datenbank** *(sofort einsatzbereit, keine Einrichtung nötig)* **oder MySQL / MariaDB** *(nicht zwingend erforderlich, aber für dauerhafte Installationen empfohlen)*.
 - Eine **Domain oder Subdomain mit HTTPS** (z. B. `https://panel.deineseite.de`).
 - **FTP/SFTP-Zugang** (z. B. FileZilla) oder der Dateimanager deines Hosters.
 

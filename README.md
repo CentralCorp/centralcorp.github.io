@@ -17,7 +17,7 @@ This repository contains the official CentralCorp website and documentation in 5
 
 | Minecraft launcher | Web panel | Installer |
 | --- | --- | --- |
-| ![CentralCorp Minecraft Launcher home screen](public/img/v2/fr/launcher-home.webp) | ![CentralCorp Panel v2 dashboard](public/img/v2/fr/panel-dashboard.webp) | ![CentralCorp Installer deployment screen](public/img/installer.png) |
+| ![CentralCorp Minecraft Launcher home screen](public/img/v2/fr/launcher-home.webp) | ![CentralCorp Panel v2 dashboard](public/img/v2/fr/panel-dashboard.webp) | ![CentralCorp Installer deployment screen](public/img/v2/fr/installer.webp) |
 
 ## Documentation scope
 

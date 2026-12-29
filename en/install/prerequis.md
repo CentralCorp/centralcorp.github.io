@@ -20,7 +20,7 @@ Before you begin, here is everything you need to have ready. **Don't worry**: yo
 ## 2. For the standalone Panel (`centralpanel-v2`)
 
 - Web hosting with **PHP 8.2+** (standard extensions are automatically checked by the Installer).
-- A **MySQL / MariaDB database** (provided by your web host).
+- An **SQLite database** *(works out of the box, zero setup)* **or MySQL / MariaDB** *(not required, but recommended for long-term production installations)*.
 - A **domain name or subdomain with HTTPS** (e.g., `https://panel.yoursite.com`).
 - **FTP/SFTP** access (e.g., FileZilla) or your web host's file manager.
 
