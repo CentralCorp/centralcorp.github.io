@@ -1,39 +1,39 @@
 ---
-title: "UI Studio : personnalisation complète sans coder"
-description: Guide complet de l’éditeur visuel UI Studio de CentralCorp (aperçu 1:1, thèmes, icônes Lucide, polices, multilingue, pages statiques, onglet Logs et presets).
+title: "UI Studio : personnaliser tout le launcher sans coder"
+description: Tutoriel simple pour utiliser l'éditeur visuel UI Studio (déplacer des boutons, icônes, polices, couleurs, pages statiques, 5 langues et presets).
 ---
 
-# UI Studio (Interface type Canva)
+# UI Studio (personnalisation facile type Canva)
 
-L’**UI Studio** (*Interface → UI Studio*) permet de personnaliser **chaque écran du launcher** sans toucher au code source : Accueil, Connexion (Azuriom, Microsoft, Hybride), Paramètres (Comptes, RAM, Lancement, Mods, Skin, Langue, Logs) et **pages statiques personnalisées**.
+L’**UI Studio** (*Interface → UI Studio*) vous permet de **redessiner entièrement votre launcher à la souris**, sans jamais ouvrir un fichier de code !
 
-![UI Studio CentralCorp](/img/v2/panel-ui-studio.png)
+![UI Studio CentralCorp](/img/v2/fr/panel-ui-studio.webp)
 
-## Fonctionnalités clés
+## Ce que vous pouvez modifier
 
-- **Aperçu 1:1 en temps réel** : le canvas embarque le vrai rendu du launcher (`980×552`, `1280×720`, `1920×1080`) avec des barres d’alignement façon Canva.
-- **Éléments protégés mais 100 % modifiables** : impossible de supprimer accidentellement les boutons essentiels (Jouer, Paramètres, Connexion, liens *Mot de passe oublié* / *Pas de compte ?*), mais leur texte, couleur, police, icône, taille, rayon, flou, ombre, survol (`hover`), état actif et position sont entièrement personnalisables.
-- **Blocs libres & liaison parent/enfant** : déplacez la barre de navigation ou la barre des paramètres, liez/déliez les boutons, ajoutez des blocs de fond translucides, textes enrichis, images, vidéos ou menus déroulants.
-- **Icônes Lucide & PNG** : recherchez dans toute la bibliothèque d’icônes vectorielles intégrées (avec couleur/taille) ou importez vos propres PNG.
-- **Polices personnalisées** : large choix + champ libre compatible Google Fonts.
-- **Pages supplémentaires statiques et sécurisées** : ajoutez des pages d’informations (règlement, boutique, wiki) — aucun script exécuté, uniquement texte, images, vidéos et boutons de retour personnalisables.
-- **Multilingue par langue (`FR`, `EN`, `ES`, `DE`, `RU`)** : personnalisez chaque libellé indépendamment par langue ; sans surcharge, le launcher applique automatiquement sa traduction intégrée.
-- **Export / Import de presets JSON** : sauvegardez et partagez vos thèmes entre plusieurs instances ou panels.
+- **Accueil** : barre de navigation, logo, sélecteur d'instance, carte serveur, actualités, profil, bouton *Jouer*, bannières d'annonce, vidéos.
+- **Connexion** : s'adapte automatiquement aux modes **Azuriom**, **Microsoft** et **Hybride** (les liens *Mot de passe oublié* et *Pas de compte ?* restent protégés et fonctionnent automatiquement avec l'URL Azuriom).
+- **Paramètres** : *Comptes*, *RAM*, *Lancement*, *Mods*, *Skin 3D*, *Langue*, *Logs*.
+- **Pages personnalisées** : créez des pages d'infos (règlement, wiki, boutique) 100 % statiques et sécurisées (texte, images, vidéos — **aucun script dangereux autorisé**).
 
-## Personnaliser l’onglet Logs des paramètres
+## Comment l'utiliser en 4 étapes simples
 
-Dans **Paramètres → catégorie Logs**, chaque élément est indépendant et personnalisable (ou masquable) :
+1. **Choisissez l'écran** à modifier en haut à gauche (ex. *Accueil*, *Connexion*, *Paramètres*).
+2. **Cliquez sur un élément** et déplacez-le / redimensionnez-le directement sur le plan (avec des barres d'alignement magnétiques comme sur Canva).
+   - Vous pouvez **lier ou délier** un bouton d'un bloc (par exemple la barre de navigation ou le bloc *Options de lancement*).
+   - Testez en **3 tailles d'écran** : `980×552`, `1280×720`, `1920×1080`.
+3. **Personnalisez le style** dans le panneau de droite :
+   - **Couleurs** (fond, bordure, texte, **survol / hover**, **état actif**)
+   - **Icône** (vaste bibliothèque d'icônes vectorielles intégrées **ou** votre propre image PNG)
+   - **Police & taille** (compatible Google Fonts)
+   - **Arrondi, flou (glassmorphism), ombre**
+   - **Textes par langue** (`FR`, `EN`, `ES`, `DE`, `RU`) — laissez vide pour garder la traduction automatique intégrée !
+4. **Sauvegardez** : les joueurs voient immédiatement le changement au prochain lancement.
 
-- **Onglet Logs** (`settings_logs_tab`)
-- **Titre Logs** (`settings_logs_title`)
-- **Texte info Logs** (`settings_logs_info`) — éditeur enrichi multiligne indépendant
-- **Visionneuse Logs anonymisés** (`settings_logs_viewer`)
-- **Bouton Actualiser** (`settings_logs_refresh_btn`)
-- **Bouton Envoyer les logs** (`settings_logs_send_btn`)
-- **ID Rapport Support** (`settings_logs_report_id`) — affiché en exemple dans UI Studio, mais **masqué dans le launcher** jusqu’à ce que le joueur envoie ses logs ou rencontre une erreur.
-
-![UI Studio sur l’onglet Logs](/img/v2/panel-ui-studio-logs.png)
-
-::: tip Astuce
-En mode **Plugin Azuriom**, l’UI Studio est strictement identique au panel autonome et utilise directement les mêmes presets JSON.
+::: tip Exporter / Importer un thème
+Vous pouvez sauvegarder toute votre création dans un fichier `.json` (**Exporter**) pour le partager ou le réimporter sur un autre panel ou sur le plugin Azuriom.
 :::
+
+## Astuce : Arrière-plans par rôle
+
+Juste à côté de l'UI Studio, l'onglet **Arrière-plans** permet d'attribuer une image de fond différente selon le rôle du joueur (ex. image exclusive pour les *VIP* ou le *Staff*).

@@ -1,34 +1,60 @@
 ---
-title: "Étape 3 : Déployer le Panel ou le Plugin Azuriom"
-description: Installez CentralCorp Panel v2 via l’Installer automatique (PHP 8.2+) ou installez le plugin natif Azuriom v2.1 sans API-extender.
+title: "Étape 3 : Installer le Panel ou le Plugin Azuriom"
+description: Tutoriel pas à pas pour installer CentralCorp Panel v2 via l'Installer automatique ou le plugin Azuriom, plus l'installation d'API-Extender, Skin API et Skin3D Viewer.
 ---
 
 # Étape 3 : Installer le Panel ou le Plugin Azuriom
 
-Choisissez **Option A** (Panel autonome) **ou** **Option B** (Plugin Azuriom).
+Choisissez **UNE seule** des deux options ci-dessous :
+- **Option A** : le **Panel autonome** (hébergé à part, gratuit).
+- **Option B** : le **Plugin Azuriom** (directement dans votre site Azuriom, 3,99€).
 
-## Option A : Panel autonome (`centralpanel-v2`) via l’Installer
+---
 
-1. Téléchargez `installer.zip` depuis la dernière release de [CentralCorp/Installer](https://github.com/CentralCorp/Installer/releases/latest).
-2. Envoyez et extrayez `installer.zip` dans le dossier web d’un **hébergement ou sous-domaine dédié** (ex. `https://panel.votresite.fr`), en **PHP 8.2+**.
-3. Ouvrez l’URL dans votre navigateur : choisissez la langue de l’installeur (**English par défaut**, Français, Español, Deutsch, Русский).
-4. L’installeur vérifie PHP, les extensions, les permissions et télécharge automatiquement la dernière release compatible de `centralpanel-v2`.
+## Option A : Installer le Panel autonome (`centralpanel-v2`)
+
+1. Téléchargez `installer.zip` depuis la dernière release de **[CentralCorp/Installer](https://github.com/CentralCorp/Installer/releases/latest)**.
+2. Envoyez et décompressez `installer.zip` dans le dossier web de votre **sous-domaine dédié** (ex. `https://panel.votresite.fr`).
+3. Ouvrez `https://panel.votresite.fr` dans votre navigateur.
+4. Choisissez votre langue en haut à droite (**Français**, English, Español, Deutsch, Русский).
+5. L’installeur vérifie automatiquement PHP 8.2+ et télécharge la dernière version du panel.
 
 ![CentralCorp Installer vérifiant l’hébergement](/img/installer.png)
 
-5. Renseignez la base de données MySQL/MariaDB et créez votre premier compte **Administrateur** (il possède tous les droits RBAC par défaut).
+6. Entrez les informations de votre base de données MySQL/MariaDB.
+7. Créez votre **premier compte Administrateur** (il possède tous les droits d'accès par défaut).
 
 ![Création du compte administrateur](/img/admincr.png)
 
-::: danger Sécurité
-Activez l’**A2F (Google/Microsoft Authenticator)** dans votre profil panel juste après la première connexion.
+::: danger Pensez à la sécurité !
+Une fois connecté, ouvrez votre profil en haut à droite et activez **l'A2F (Google Authenticator ou Microsoft Authenticator)**.
 :::
 
-## Option B : Plugin Azuriom (`centralcorp-panel-plugin`)
+### Installer les plugins Azuriom requis (si mode Azuriom ou Hybride)
 
-1. Achetez et téléchargez le plugin (privé, **3,99€**) exclusivement sur l’[Azuriom Market](https://market.azuriom.com/resources/163), puis installez-le dans `plugins/centralcorp`.
-2. Activez-le dans **Admin → Plugins** sur votre site **Azuriom 1.1+**.
-3. Aucun plugin `API-extender` n’est nécessaire : le plugin utilise directement l’authentification, les rôles, la monnaie, les serveurs et la maintenance d’Azuriom.
-4. *(Optionnel)* Installez les plugins Azuriom `filemanager` et `skin-api` pour enrichir la gestion des fichiers et des skins.
+Si vos joueurs se connectent avec leur compte **Azuriom** sur le Panel autonome, installez ces plugins **sur votre site Azuriom** :
 
-Passez à l’[Étape 4 : Configuration complète](/fr/install/step4).
+1. Allez dans **Admin → Plugins** sur votre site Azuriom.
+2. Recherchez et installez :
+   - **[API-Extender](https://market.azuriom.com/resources/167)** *(obligatoire pour le mode Azuriom / Hybride sur le Panel autonome)* — générez une clé API dans les réglages d'API-Extender puis collez l'URL de votre site Azuriom et cette clé dans **Système → Configuration** sur le Panel CentralCorp.
+   - **[Skin API](https://market.azuriom.com/resources/18)** *(recommandé pour afficher/changer les skins et capes)*.
+   - **[Skin3D Viewer](https://market.azuriom.com/resources/148)** *(optionnel, pour le rendu 3D des skins)*.
+3. Activez-les dans **Admin → Plugins**.
+
+*(Si vous utilisez uniquement le mode **Microsoft**, vous n'avez besoin d'aucun de ces plugins Azuriom !)*
+
+---
+
+## Option B : Installer le Plugin Azuriom (`centralcorp-panel-plugin`)
+
+1. Achetez et téléchargez le plugin (privé, **3,99€**) uniquement sur l’**[Azuriom Market](https://market.azuriom.com/resources/163)**.
+2. Placez le dossier du plugin dans `plugins/centralcorp` (ou installez-le directement depuis **Admin → Plugins** sur Azuriom avec votre clé de site Azuriom).
+3. Cliquez sur **Activer**.
+4. **C'est tout !**
+   - ❌ **Pas besoin** d'`API-Extender` (le plugin est déjà dans Azuriom).
+   - ❌ **Pas besoin** de plugin externe `filemanager` (le gestionnaire de fichiers moderne est **déjà intégré** !).
+5. *(Recommandé si vous utilisez les comptes Azuriom / Hybride)* : installez et activez **[Skin API](https://market.azuriom.com/resources/18)** et éventuellement **[Skin3D Viewer](https://market.azuriom.com/resources/148)** depuis **Admin → Plugins**.
+
+---
+
+Passez à l’[Étape 4 : Configurer votre serveur et vos instances](/fr/install/step4).

@@ -1,19 +1,60 @@
 ---
-title: "Шаг 3: Установка панели или плагина Azuriom"
-description: Разверните CentralCorp Panel v2 через Installer или установите нативный плагин Azuriom.
+title: "Шаг 3: Установить панель или плагин Azuriom"
+description: Пошаговая инструкция по установке CentralCorp Panel v2 через автоматический установщик или плагина Azuriom, а также установке API-Extender, Skin API и Skin3D Viewer.
 ---
 
-# Шаг 3: Панель или плагин Azuriom
+# Шаг 3: Установить панель или плагин Azuriom
 
-## Вариант A: Автономная панель (`centralpanel-v2`)
-1. Скачайте `installer.zip` из [CentralCorp/Installer](https://github.com/CentralCorp/Installer/releases/latest).
-2. Распакуйте на поддомене **PHP 8.2+**, выберите язык (**English по умолчанию**, Français, Español, Deutsch, Русский), подключите БД и создайте **Admin**.
+Выберите **ОДИН** из двух вариантов ниже:
+- **Вариант A**: **отдельная панель** (ставится на свой хостинг, бесплатно).
+- **Вариант B**: **плагин Azuriom** (прямо внутри вашего сайта Azuriom, 3,99€).
 
-![CentralCorp Installer](/img/installer.png)
-![Создание администратора](/img/admincr.png)
+---
 
-## Вариант B: Плагин Azuriom (`centralcorp-panel-plugin`)
-1. Приобретите и скачайте плагин (приватный, **3,99€**) исключительно на [Azuriom Market](https://market.azuriom.com/resources/163), затем распакуйте в `plugins/centralcorp`.
-2. Включите в **Admin → Plugins** на **Azuriom 1.1+** (без `API-extender`).
+## Вариант A: Установка отдельной панели (`centralpanel-v2`)
 
-Далее: [Шаг 4 — Настройка](/ru/install/step4).
+1. Скачайте `installer.zip` из последнего релиза **[CentralCorp/Installer](https://github.com/CentralCorp/Installer/releases/latest)**.
+2. Загрузите и распакуйте `installer.zip` в корневую папку сайта на вашем **отдельном поддомене** (например, `https://panel.vashsite.ru`).
+3. Откройте `https://panel.vashsite.ru` в браузере.
+4. Выберите язык в правом верхнем углу (Français, English, Español, Deutsch, **Русский**).
+5. Установщик сам проверит PHP 8.2+ и скачает свежую версию панели.
+
+![CentralCorp Installer проверяет хостинг](/img/installer.png)
+
+6. Введите данные для подключения к базе данных MySQL/MariaDB.
+7. Создайте свой **первый аккаунт администратора** (у него по умолчанию есть все права доступа).
+
+![Создание аккаунта администратора](/img/admincr.png)
+
+::: danger Подумайте о безопасности!
+Сразу после входа откройте свой профиль в правом верхнем углу и включите **2FA (Google Authenticator или Microsoft Authenticator)**.
+:::
+
+### Установка нужных плагинов Azuriom (если режим Azuriom или Гибрид)
+
+Если ваши игроки входят в отдельную панель через аккаунт **Azuriom**, поставьте эти плагины **на свой сайт Azuriom**:
+
+1. Перейдите в **Админ-панель → Плагины** на вашем сайте Azuriom.
+2. Найдите и установите:
+   - **[API-Extender](https://market.azuriom.com/resources/167)** *(обязателен для режимов Azuriom / Гибрид на отдельной панели)* — создайте API-ключ в настройках API-Extender, затем вставьте URL вашего сайта Azuriom и этот ключ в **Система → Конфигурация** в панели CentralCorp.
+   - **[Skin API](https://market.azuriom.com/resources/18)** *(рекомендуется, чтобы видеть и менять скины и плащи)*.
+   - **[Skin3D Viewer](https://market.azuriom.com/resources/148)** *(по желанию, для 3D-отображения скинов)*.
+3. Включите их в разделе **Админ-панель → Плагины**.
+
+*(Если вы используете только вход через **Microsoft**, ни один из этих плагинов Azuriom вам не нужен!)*
+
+---
+
+## Вариант B: Установка плагина Azuriom (`centralcorp-panel-plugin`)
+
+1. Купите и скачайте плагин (он приватный, **3,99€**) — доступен только на **[Azuriom Market](https://market.azuriom.com/resources/163)**.
+2. Загрузите папку плагина в `plugins/centralcorp` (или установите его прямо через **Админ-панель → Плагины** в Azuriom по ключу вашего сайта).
+3. Нажмите **Включить**.
+4. **Вот и всё!**
+   - ❌ **Не нужен** `API-Extender` (плагин уже работает внутри Azuriom).
+   - ❌ **Не нужен** внешний плагин `filemanager` (современный файловый менеджер **уже встроен**!).
+5. *(Рекомендуется для аккаунтов Azuriom / Гибрид)*: установите и включите **[Skin API](https://market.azuriom.com/resources/18)** и при желании **[Skin3D Viewer](https://market.azuriom.com/resources/148)** в разделе **Админ-панель → Плагины**.
+
+---
+
+Переходите к [Шагу 4: Настройка сервера и инстансов](/ru/install/step4).

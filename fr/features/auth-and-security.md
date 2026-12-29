@@ -1,54 +1,65 @@
 ---
-title: "Authentification, RBAC, A2F, Audit & Logs Joueurs"
-description: Configurez l’authentification Azuriom/Microsoft/Hybride, la maintenance, le RBAC/A2F du panel et les logs crash anonymisés.
+title: "Authentification, RBAC, A2F, Maintenance & Logs"
+description: Guide simple pour configurer la connexion Azuriom/Microsoft/Hybride, la maintenance avec joueurs Microsoft, le RBAC/A2F du panel et les logs anonymisés.
 ---
 
 # Auth, Sécurité, RBAC, A2F & Logs
 
-## 1. Modes d’authentification
+## 1. Choisir comment vos joueurs se connectent
 
-CentralCorp propose 3 modes dynamiques :
-- **Azuriom** : connexion avec le compte Azuriom du joueur (nativement sur le plugin, ou via `API-extender` sur le panel autonome).
-- **Microsoft** : connexion officielle Microsoft Entra ID / Xbox Live / Minecraft.
-- **Hybride (`both`)** : les joueurs choisissent entre Azuriom ou Microsoft sur le même écran.
+Dans les paramètres généraux, CentralCorp propose **3 modes** :
+- **Azuriom** : les joueurs utilisent le compte de votre site Azuriom *(natif dans le plugin, ou via [API-Extender](https://market.azuriom.com/resources/167) dans le panel autonome)*.
+- **Microsoft** : les joueurs utilisent leur vrai compte Minecraft/Microsoft officiel.
+- **Hybride (`both`)** : les deux boutons apparaissent ensemble pour laisser le choix aux joueurs.
 
-### Configurer le Client ID Microsoft (Azure)
+### Activer la connexion Microsoft (gratuit sur Azure)
 
-1. Ouvrez le **[Portail Microsoft Azure / Entra ID](https://portal.azure.com/)** → **App registrations** → **New registration**.
-2. Choisissez les comptes pris en charge (*Personal Microsoft accounts* / *Multitenant + personal*).
-3. Ajoutez l’URI de redirection adaptée et copiez l’**Application (client) ID**.
-4. Collez ce Client ID dans les paramètres généraux de votre panel ou plugin.
+1. Connectez-vous au **[Portail Microsoft Azure](https://portal.azure.com/)** → **App registrations** → **New registration**.
+2. Choisissez *Personal Microsoft accounts* (ou *Multitenant + personal*).
+3. Copiez l'**Application (client) ID**.
+4. Collez-le dans les **Paramètres généraux** de votre panel ou plugin.
 
-## 2. Maintenance & Whitelist
+### Protéger votre serveur contre les faux launchers & vols de pseudo
 
-- **Maintenance globale** (*Serveur & Config → Maintenance globale*) : bloque tout le launcher.
-- **Maintenance par instance** (*Instances → Maintenance*) : bloque uniquement l’instance sélectionnée.
-- Dans les deux cas, définissez un message personnalisé ainsi que les **rôles** et **pseudos** autorisés à contourner (*bypass*).
-- **Whitelist** (*Instances → Whitelist*) : restreint l’accès d’une instance à une liste de joueurs ou de rôles.
+Activez **[CentralCorp Auth-Guard](/fr/features/auth-guard)** pour bloquer tout joueur qui n'utilise pas votre launcher officiel ou qui tente de prendre le pseudo Microsoft d'un autre joueur en mode Hybride !
 
-## 3. RBAC, A2F & Logs d’audit *(Panel autonome uniquement)*
+## 2. Maintenance globale, Maintenance par instance & Whitelist
 
-Sur le plugin Azuriom, les utilisateurs, rôles, A2F et journaux sont déjà gérés nativement par Azuriom. Sur **CentralCorp Panel v2**, vous disposez en plus de :
+- **Maintenance globale** (*Serveur & Config → Maintenance globale*) : ferme tout le launcher avec un message personnalisé.
+- **Maintenance par instance** (*Instances → Maintenance*) : ferme uniquement une instance précise.
+- **Whitelist** (*Instances → Whitelist*) : autorise uniquement certains joueurs ou rôles (portée **Instance** ou **Globale**).
+- Sur le **panel** comme sur le **plugin**, vous pouvez cocher directement :
+  - les **rôles** (panel ou Azuriom),
+  - les **joueurs Microsoft enregistrés** (avec recherche),
+  - les **utilisateurs Azuriom**,
+  - ou saisir un **pseudo / rôle manuellement**.
 
-### Contrôle d’accès (RBAC)
-Créez des utilisateurs panel, assignez des rôles personnalisés et cochez précisément leurs permissions (Dashboard, Instances, CurseForge, CDN, UI Studio, Logs joueurs, Utilisateurs, etc.). Le dernier administrateur est automatiquement protégé contre la suppression.
+![Maintenance globale avec sélection des joueurs Microsoft](/img/v2/fr/panel-security.webp)
 
-![Rôles et permissions RBAC](/img/v2/panel-rbac.png)
+![Gestion des joueurs Microsoft](/img/v2/fr/panel-players.webp)
 
-### Authentification à deux facteurs (A2F / TOTP)
-Chaque utilisateur peut activer Google Authenticator ou Microsoft Authenticator par QR code dans son profil, avec codes de secours. Un administrateur peut aussi **imposer l’A2F** à certains utilisateurs ou la réinitialiser.
+## 3. Sécurité avancée du Panel *(Panel autonome uniquement)*
 
-### Logs d’audit admin
-Enregistre les actions administratives, l’utilisateur, la date et l’adresse IP (**masquée par défaut avec bouton click-to-reveal**). Une **durée de rétention configurable** purge automatiquement les anciens logs.
+*(Sur le plugin Azuriom, les comptes staff, rôles, A2F et journaux sont déjà gérés par Azuriom.)*
 
-![Logs d’audit du panel](/img/v2/panel-audit-logs.png)
+### Rôles & permissions (RBAC)
+Créez des comptes pour vos modérateurs ou développeurs et cochez **exactement** ce qu'ils ont le droit de voir ou modifier (Instances, CurseForge, CDN, UI Studio, Logs joueurs, etc.). Le dernier administrateur ne peut pas être supprimé par erreur.
 
-## 4. Logs crash joueurs anonymisés (`CC-XXXX-XXXX`)
+![Rôles et permissions RBAC](/img/v2/fr/panel-rbac.webp)
+
+### Double authentification (A2F / TOTP)
+Chaque membre de l'équipe peut activer **Google Authenticator** ou **Microsoft Authenticator** en scannant un QR code dans son profil (avec codes de secours). Un admin peut aussi **rendre l'A2F obligatoire** pour certains comptes.
+
+### Logs d'audit admin
+Chaque action importante est enregistrée (qui, quand, quoi) avec l'adresse IP **cachée par défaut** (bouton pour l'afficher) et une **purge automatique** après X jours.
+
+![Logs d’audit du panel](/img/v2/fr/panel-audit-logs.webp)
+
+## 4. Logs de crash joueurs anonymisés (`CC-XXXX-XXXX`)
 
 Disponible sur **Panel v2** et **Plugin Azuriom** :
-- Dans **Paramètres → Logs** du launcher, le joueur visualise ses logs launcher + Minecraft avec **masquage automatique** (tokens, JWT, UUID, pseudos, e-mails, IP, chemins locaux).
-- Lorsqu’il clique sur **Envoyer les logs**, le fichier est envoyé de façon sécurisée (via Rust, sans erreur CORS) et ré-anonymisé côté serveur.
-- Un identifiant unique (ex. `CC-8F3K-92M1`) s’affiche : le joueur peut le copier et l’envoyer dans un ticket Discord.
-- L’administrateur retrouve instantanément le log dans **Logs & Support → Logs joueurs** (recherche par ID, téléchargement `.txt`, suppression et purge).
+- Dans **Paramètres → Logs** du launcher, le joueur voit ses logs avec **toutes les infos privées remplacées par `***`** (tokens, UUID, pseudos, e-mails, IP, chemins Windows/Linux/macOS).
+- En cliquant sur **Envoyer les logs**, un code unique (ex. `CC-8F3K-92M1`) s'affiche.
+- Le joueur vous donne simplement ce code dans un ticket Discord et vous retrouvez son rapport dans **Logs joueurs** !
 
-![Logs joueurs anonymisés](/img/v2/panel-player-logs.png)
+![Logs joueurs anonymisés](/img/v2/fr/panel-player-logs.webp)

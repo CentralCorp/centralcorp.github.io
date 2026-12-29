@@ -1,55 +1,86 @@
 ---
-title: "Étape 4 : Configuration complète"
-description: Configurez les instances, loaders (Vanilla/Forge/Fabric/NeoForge/Quilt), fichiers, explorateur Ignore, mods optionnels, whitelist et maintenance.
+title: "Étape 4 : Configuration pas à pas"
+description: Guide simple avec captures d'écran pour configurer vos instances, le Loader (Vanilla/Forge/Fabric/LegacyFabric/NeoForge/Quilt), vos fichiers, Ignore, la Whitelist, la Maintenance et Auth-Guard.
 ---
 
-# Étape 4 : Configuration complète
+# Étape 4 : Configuration pas à pas
 
-Une fois connecté au panel (ou au plugin Azuriom), configurez vos instances et vos services.
+Une fois connecté à votre **Panel** (ou à votre **Plugin Azuriom**), suivez ces étapes dans l'ordre. **Les menus et les textes sont désormais identiques sur les deux !**
 
-## 1. Multi-instances & sélecteur actif
+## 1. Créer et modifier une instance
 
-Dans **Launcher & Contenu → Instances**, créez autant d’instances que souhaité (ex. *Survival Modded*, *Vanilla+*). Utilisez le **sélecteur d’instance active** en haut du panel pour basculer entre vos instances avant de modifier leur Loader, leurs mods optionnels, leurs fichiers ignorés, leur whitelist ou leur maintenance.
+Allez dans **Instances**. Une instance = un serveur ou un modpack (ex. *Survival Modded*, *Vanilla+*).
 
-![Gestion des instances CentralCorp](/img/v2/panel-instances.png)
+![Gestion des instances CentralCorp](/img/v2/fr/panel-instances.webp)
 
-## 2. Loader, Vanilla, Java & RAM
+Cliquez sur **Modifier** pour régler le nom, l'icône, l'image de fond, le serveur Minecraft associé, la connexion automatique (`Auto-connect`) et le **mode Auth-Guard** propre à cette instance :
 
-Dans l’onglet **Loader** de l’instance active :
-- Choisissez la **version Minecraft** (ex. `1.20.1`, `1.21.1`).
-- Choisissez le **type de loader** :
-  - **`Vanilla`** — masque automatiquement les champs de build et désactive le loader.
-  - **`Forge`**, **`Fabric`**, **`LegacyFabric`**, **`NeoForge`**, **`Quilt`** — sélectionnez la version exacte du build.
-- Définissez la **RAM min / max** par défaut, la **version Java** souhaitée, l’option **Java embarqué**, la **vérification d’intégrité des fichiers**, ainsi que les **arguments JVM / jeu**.
+![Modifier une instance](/img/v2/fr/panel-instance-edit.webp)
 
-![Configuration du Loader et de la RAM](/img/v2/panel-loader.png)
+::: tip Sélecteur d'instance active
+En haut de l'écran, vous pouvez choisir l'instance sur laquelle vous travaillez avant d'aller dans *Loader*, *Mods optionnels*, *Ignore*, *Whitelist* ou *Maintenance*.
+:::
 
-## 3. Gestionnaire de fichiers & explorateur `Ignore`
+## 2. Régler la version Minecraft, le Loader, Java et la RAM
 
-Placez vos dossiers `mods/`, `config/`, `resourcepacks/`, `shaderpacks/` dans le **Gestionnaire de fichiers** (autonome dans *Launcher & Contenu*).
+Ouvrez l'onglet **Loader** :
+- **Version de Minecraft** : ex. `1.20.1`, `1.21.1`, `1.12.2`.
+- **Type de Loader** :
+  - **`Vanilla`** : sans mods (les réglages de build se masquent automatiquement).
+  - **`Forge`**, **`Fabric`**, **`NeoForge`**, **`Quilt`** : choisissez la version de build dans la liste déroulante.
+  - **`LegacyFabric`** : **fonctionne uniquement pour Minecraft `1.13.2` et plus ancien** (ex. `1.8.9`, `1.12.2`). Pour `1.20.1` ou plus récent, utilisez **Fabric**.
+- **Version Java** : laissez vide pour la détection automatique, ou forcez `8`, `17` ou `21`.
+- **RAM min / max** : ex. `2048` / `4096` Mo (ou `4096` / `8192` pour un gros modpack).
+- **Java embarqué** : laisse le launcher télécharger la bonne version de Java tout seul pour le joueur.
+- **Vérification stricte des fichiers** : empêche les joueurs d'ajouter des mods de triche.
 
-Dans l’onglet **Ignore**, parcourez directement les dossiers/fichiers de l’instance active grâce à l’explorateur intégré : cliquez sur **Sélectionner** pour exclure un chemin de la synchronisation (ex. `options.txt`, `shaderpacks`), ou sur **Désélectionner** pour le réintégrer. Vous pouvez appliquer la règle à l’instance active ou en global (panel).
+![Configuration du Loader et de la RAM](/img/v2/fr/panel-loader.webp)
 
-![Explorateur de fichiers Ignore](/img/v2/panel-ignore.png)
+## 3. Envoyer vos fichiers & configurer `Ignore`
 
-## 4. Mods optionnels
+Ouvrez le **Gestionnaire de fichiers** (déjà intégré, sans plugin externe !) pour envoyer vos dossiers `mods/`, `config/`, `resourcepacks/`, `shaderpacks/`.
 
-Dans **Mods optionnels**, choisissez les mods que les joueurs peuvent activer/désactiver librement dans les paramètres du launcher (avec nom, description, recommandation et image).
+Ensuite, dans l'onglet **Ignore**, parcourez les fichiers de l'instance et cliquez sur :
+- **Sélectionner** pour **exclure** un fichier de la synchronisation (ex. `options.txt` ou `shaderpacks` pour que les joueurs gardent leurs réglages graphiques).
+- **Désélectionner** pour le réintégrer.
 
-## 5. Whitelist & Maintenance (Globale vs Par instance)
+![Explorateur de fichiers Ignore](/img/v2/fr/panel-ignore.webp)
 
-- **Whitelist** : située dans **Instances → Whitelist** (liée à l’instance active).
-- **Maintenance par instance** : située dans **Instances → Maintenance** — bloque uniquement l’instance choisie avec message et liste de bypass (rôles/utilisateurs).
-- **Maintenance globale** : située dans **Serveur & Config → Maintenance globale** — bloque l’ensemble du launcher.
+## 4. Configurer la Whitelist
 
-![Maintenance par instance](/img/v2/panel-maintenance.png)
+Allez dans **Instances → Whitelist** :
+1. Activez l'interrupteur **Activer la whitelist pour cette instance**.
+2. Choisissez la **Portée** : uniquement l'**Instance active** ou **Globale** (toutes les instances).
+3. Ajoutez qui vous voulez de 4 façons :
+   - **Pseudos manuels** (séparés par des virgules ou retours à la ligne).
+   - **Rôles manuels**.
+   - **Joueurs Microsoft** enregistrés (cases à cocher avec recherche).
+   - **Utilisateurs & rôles Azuriom** (natifs dans le plugin, ou via API-Extender dans le panel).
 
-## 6. Poursuivre avec les guides avancés
+![Gestion de la Whitelist](/img/v2/fr/panel-whitelist.webp)
 
-- [UI Studio (personnalisation complète sans code)](/fr/features/ui-studio)
-- [CurseForge (mods, modpacks & mises à jour)](/fr/features/curseforge)
-- [Cloudflare R2 CDN (optimiser la bande passante)](/fr/features/cdn-r2)
-- [Auth Azuriom/Microsoft/Hybride, RBAC, A2F & Logs](/fr/features/auth-and-security)
+## 5. Maintenance globale vs Maintenance par instance
+
+- **Maintenance par instance** (*Instances → Maintenance*) : ferme **une seule instance** (pratique pour mettre à jour un serveur sans bloquer les autres).
+- **Maintenance globale** (*Serveur & Config → Maintenance globale*) : ferme **tout le launcher**.
+
+Dans les deux cas, vous pouvez :
+- écrire un message personnalisé,
+- cocher les **rôles** autorisés à passer (*bypass*),
+- cocher directement les **joueurs Microsoft** ET les **utilisateurs Azuriom** (ou saisir un pseudo manuellement).
+
+![Maintenance par instance avec sélection des joueurs Microsoft](/img/v2/fr/panel-maintenance.webp)
+
+## 6. Protéger votre serveur avec Auth-Guard
+
+Avant d'ouvrir au public, activez **[Auth-Guard](/fr/features/auth-guard)** pour garantir que personne ne peut usurper un pseudo ni contourner votre launcher officiel !
+
+## 7. Guides complémentaires
+
+- [UI Studio (personnaliser tout le launcher sans coder)](/fr/features/ui-studio)
+- [CurseForge (installer des mods et modpacks en 1 clic)](/fr/features/curseforge)
+- [CDN Cloudflare R2 (téléchargements rapides et gratuits)](/fr/features/cdn-r2)
+- [Auth, RBAC, A2F & Logs anonymisés](/fr/features/auth-and-security)
 - [Discord Rich Presence](/fr/features/discord-rpc)
 
-Quand tout est prêt, passez à l’[Étape 5 : Compilation & Distribution](/fr/install/step5).
+Quand tout est prêt, passez à l’[Étape 5 : Compiler et distribuer votre Launcher](/fr/install/step5).

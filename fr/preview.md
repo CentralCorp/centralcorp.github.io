@@ -1,48 +1,30 @@
 ---
 title: Aperçu du CentralCorp Launcher
-description: "Découvrez les écrans du launcher Minecraft CentralCorp v5 (Tauri v2) : accueil, connexion hybride, comptes, skin 3D, mods optionnels et logs anonymisés."
+description: Découvrez les écrans du launcher CentralCorp en français (accueil, connexion hybride, logs anonymisés) personnalisables à 100 % dans UI Studio.
 ---
 
 # Aperçu du Launcher
 
-Découvrez l’interface du **CentralCorp Launcher** (propulsé par Tauri v2 & Rust). **100 % des écrans ci-dessous sont personnalisables sans coder** depuis l’[UI Studio](/fr/features/ui-studio).
+Voici à quoi ressemble le **CentralCorp Launcher** par défaut. **Chaque bouton, couleur, texte, icône et arrière-plan est modifiable sans coder** depuis l’[UI Studio](/fr/features/ui-studio).
 
 ## 1. Écran d’accueil
 
-Navigation responsive, sélecteur d’instance, statut serveur en temps réel, actualités, profil joueur et bouton de lancement.
+Sélecteur d'instance, statut du serveur en direct, actualités, profil du joueur et bouton *Jouer*.
 
-![Écran d’accueil du CentralCorp Launcher](/img/v2/launcher-home.png)
+![Écran d’accueil du CentralCorp Launcher](/img/v2/fr/launcher-home.webp)
 
-## 2. Connexion (Azuriom, Microsoft ou Hybride)
+## 2. Écran de connexion (Azuriom, Microsoft ou Hybride)
 
-L’écran de connexion s’adapte automatiquement au mode choisi (`azuriom`, `microsoft` ou `both`/hybride). Les liens *Mot de passe oublié* et *Pas de compte ?* sont pré-remplis automatiquement à partir de l’URL Azuriom.
+S'adapte automatiquement au mode choisi dans le panel/plugin. Les liens *Mot de passe oublié* et *Pas de compte ?* pointent automatiquement vers votre site Azuriom.
 
-![Écran de connexion hybride du CentralCorp Launcher](/img/v2/launcher-login.png)
+![Écran de connexion hybride du CentralCorp Launcher](/img/v2/fr/launcher-login.webp)
 
-## 3. Gestion multi-comptes
+## 3. Onglet Logs anonymisés & ID Support
 
-Connectez et basculez entre plusieurs comptes Azuriom et Microsoft depuis les paramètres.
+Les joueurs peuvent consulter leurs logs (avec masquage automatique des données privées) et les envoyer au support en 1 clic. Un code unique (`CC-XXXX-XXXX`) s'affiche pour retrouver facilement le log dans le panel/plugin.
 
-![Gestion des comptes dans CentralCorp Launcher](/img/v2/launcher-accounts.png)
-
-## 4. Skin 3D & capes officielles
-
-Visualisez votre skin en 3D, basculez entre les modèles Classic/Slim, importez un PNG par glisser-déposer et choisissez une cape officielle Microsoft.
-
-![Aperçu 3D du skin dans CentralCorp Launcher](/img/v2/launcher-skin.png)
-
-## 5. Mods optionnels
-
-Activez ou désactivez en un clic les mods optionnels configurés sur l’instance active.
-
-![Sélection des mods optionnels dans CentralCorp Launcher](/img/v2/launcher-mods.png)
-
-## 6. Logs anonymisés & ID de support
-
-Les joueurs peuvent consulter les logs du launcher et de Minecraft (avec masquage automatique des tokens, UUID, pseudos, e-mails, IP et chemins locaux) puis les envoyer au panel/plugin en un clic. Un identifiant unique (`CC-XXXX-XXXX`) apparaît uniquement après envoi pour faciliter le support sur Discord.
-
-![Onglet Logs anonymisés dans CentralCorp Launcher](/img/v2/launcher-logs.png)
+![Onglet Logs anonymisés dans CentralCorp Launcher](/img/v2/fr/launcher-logs.webp)
 
 ---
 
-Pour personnaliser chacun de ces écrans, consultez le guide [UI Studio](/fr/features/ui-studio) ou commencez l’[installation](/fr/install/prerequis).
+Envie de tout personnaliser ? Découvrez l’[UI Studio](/fr/features/ui-studio) ou commencez l’[installation](/fr/install/prerequis).

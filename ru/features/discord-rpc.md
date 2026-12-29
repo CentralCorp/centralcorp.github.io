@@ -1,10 +1,29 @@
 ---
 title: "Discord Rich Presence (RPC)"
-description: Создайте приложение Discord и настройте Rich Presence глобально или для каждого инстанса.
+description: Простое руководство, как показывать ваш сервер и запущенный инстанс в статусе Discord у игроков.
 ---
 
 # Discord Rich Presence (RPC)
 
-1. Откройте **[Discord Developer Portal](https://discord.com/developers/applications)** → **New Application**.
-2. Скопируйте **Application ID** и загрузите изображения в **Rich Presence → Art Assets**.
-3. Включите **Discord RPC** и используйте плейсхолдер **`{instance}`** для имени активного инстанса.
+Показывайте прямо в профиле Discord у игроков **«Играет в МойСервер — Survival Modded»**, вместе с вашим логотипом и кликабельными кнопками!
+
+![Настройка Discord Rich Presence](/img/v2/ru/panel-rpc.webp)
+
+## 1. Создайте приложение в Discord (бесплатно)
+
+1. Зайдите на **[Discord Developer Portal](https://discord.com/developers/applications)**.
+2. Нажмите **New Application** и введите название вашего сервера.
+3. В разделе **General Information** скопируйте **Application ID** (длинное число).
+4. Перейдите в **Rich Presence → Art Assets** и загрузите свои картинки (например, `logo`, `survival`). Запомните **точное имя** каждой картинки.
+
+## 2. Настройте в CentralCorp (панель или плагин)
+
+1. Откройте **Сервер и конфиг → Discord RPC** *(панель)* или **Конфигурация → Discord RPC** *(плагин)*.
+2. Включите RPC и вставьте **Application ID**.
+3. Напишите тексты (`Детали`, `Статус`). Подсказка: впишите **`{instance}`**, чтобы автоматически подставлялось название запущенного игроком сервера!
+4. Укажите **точные имена** картинок (большой и маленькой) и кнопки (например, *Зайти в Discord*, *Сайт*).
+5. Нажмите **Сохранить**.
+
+::: tip Картинка ещё не появилась?
+Discord иногда обновляет новые изображения из *Art Assets* через 5–10 минут.
+:::

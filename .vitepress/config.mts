@@ -1,7 +1,7 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
 
 const siteUrl = 'https://centralcorp.github.io'
-const socialImage = `${siteUrl}/img/v2/launcher-home.png`
+const socialImage = `${siteUrl}/img/v2/fr/launcher-home.webp`
 
 const localeCodes = ['fr', 'en', 'es', 'de', 'ru'] as const
 type LocaleCode = (typeof localeCodes)[number]
@@ -28,6 +28,7 @@ const sharedPages = [
     'features/curseforge.md',
     'features/cdn-r2.md',
     'features/auth-and-security.md',
+    'features/auth-guard.md',
     'features/discord-rpc.md',
 ]
 
@@ -73,6 +74,7 @@ function makeSidebar(lang: LocaleCode, labels: {
     curseforge: string
     cdnR2: string
     authSecurity: string
+    authGuard: string
     discordRpc: string
 }) {
     const groups = [
@@ -94,6 +96,7 @@ function makeSidebar(lang: LocaleCode, labels: {
                 { text: labels.curseforge, link: `/${lang}/features/curseforge` },
                 { text: labels.cdnR2, link: `/${lang}/features/cdn-r2` },
                 { text: labels.authSecurity, link: `/${lang}/features/auth-and-security` },
+                { text: labels.authGuard, link: `/${lang}/features/auth-guard` },
                 { text: labels.discordRpc, link: `/${lang}/features/discord-rpc` },
             ],
         },
@@ -202,6 +205,7 @@ export default defineConfig({
                     curseforge: 'CurseForge (Mods & Modpacks)',
                     cdnR2: 'CDN Cloudflare R2',
                     authSecurity: 'Auth, RBAC, 2FA & Logs',
+                    authGuard: 'Auth-Guard (Anti-contournement)',
                     discordRpc: 'Discord Rich Presence',
                 }),
                 outline: { label: 'Sur cette page' },
@@ -237,6 +241,7 @@ export default defineConfig({
                     curseforge: 'CurseForge (Mods & Modpacks)',
                     cdnR2: 'Cloudflare R2 CDN',
                     authSecurity: 'Auth, RBAC, 2FA & Logs',
+                    authGuard: 'Auth-Guard (Server Security)',
                     discordRpc: 'Discord Rich Presence',
                 }),
             },
@@ -267,6 +272,7 @@ export default defineConfig({
                     curseforge: 'CurseForge (Mods y Modpacks)',
                     cdnR2: 'CDN Cloudflare R2',
                     authSecurity: 'Auth, RBAC, 2FA y Logs',
+                    authGuard: 'Auth-Guard (Seguridad del servidor)',
                     discordRpc: 'Discord Rich Presence',
                 }),
                 outline: { label: 'En esta página' },
@@ -302,6 +308,7 @@ export default defineConfig({
                     curseforge: 'CurseForge (Mods & Modpacks)',
                     cdnR2: 'Cloudflare R2 CDN',
                     authSecurity: 'Auth, RBAC, 2FA & Logs',
+                    authGuard: 'Auth-Guard (Server-Schutz)',
                     discordRpc: 'Discord Rich Presence',
                 }),
                 outline: { label: 'Auf dieser Seite' },
@@ -337,6 +344,7 @@ export default defineConfig({
                     curseforge: 'CurseForge (Моды и модпаки)',
                     cdnR2: 'CDN Cloudflare R2',
                     authSecurity: 'Auth, RBAC, 2FA и логи',
+                    authGuard: 'Auth-Guard (Защита сервера)',
                     discordRpc: 'Discord Rich Presence',
                 }),
                 outline: { label: 'На этой странице' },

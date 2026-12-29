@@ -1,41 +1,40 @@
 ---
-title: "CurseForge : gestionnaire de mods & modpacks"
-description: Obtenez votre clé API CurseForge, installez mods et modpacks avec choix de version, réconciliation Murmur2 et mises à jour en un clic.
+title: "CurseForge : installer des mods et modpacks en quelques clics"
+description: Guide débutant pour obtenir une clé API CurseForge gratuite, installer des mods ou gros modpacks et tout mettre à jour en 1 clic.
 ---
 
 # Gestionnaire CurseForge (Mods & Modpacks)
 
-CentralCorp intègre un gestionnaire **CurseForge** complet (disponible sur **Panel v2** et **Plugin Azuriom**), strictement scopé à l’instance active.
+Le gestionnaire **CurseForge** intégré (*Launcher & Contenu → CurseForge*) fonctionne exactement de la même manière sur le **Panel v2** et le **Plugin Azuriom**.
 
-![Gestionnaire CurseForge CentralCorp](/img/v2/panel-curseforge.png)
+![Gestionnaire CurseForge CentralCorp](/img/v2/fr/panel-curseforge.webp)
 
-## 1. Obtenir une clé API CurseForge
+## 1. Obtenir votre clé API gratuite (2 minutes)
 
-1. Rendez-vous sur la **[CurseForge Developer Console](https://console.curseforge.com/)**.
-2. Créez un compte développeur (gratuit) et une organisation si nécessaire.
-3. Générez une clé API (`$2a$10$...`).
-4. Copiez-la intégralement (y compris le préfixe `$2a$10$`) et collez-la dans **CurseForge → Clé API** sur votre panel ou plugin.
+1. Allez sur la **[CurseForge Developer Console](https://console.curseforge.com/)**.
+2. Créez un compte développeur gratuit.
+3. Cliquez sur **API Keys** et générez une nouvelle clé (elle commence toujours par **`$2a$10$`**).
+4. Copiez la clé **en entier** (sans espace avant/après) et collez-la dans **CurseForge → Clé API**.
 
 ::: warning Erreur HTTP 403 ?
-Vérifiez que la clé API commence bien par `$2a$10$` et qu’aucun espace n’a été copié au début ou à la fin.
+Vérifiez que la clé commence bien par `$2a$10$` et qu'il n'y a pas d'espace caché à la fin.
 :::
 
-## 2. Installer un mod (avec choix de version)
+## 2. Installer un mod (et choisir sa version)
 
-- La recherche filtre automatiquement selon la **version Minecraft** et le **loader** de l’instance active.
-- Par défaut la dernière version compatible est sélectionnée, mais vous pouvez **choisir manuellement une version précise**.
-- Compatible avec les IDs de fichiers CurseForge à 6, 7 et 8 chiffres (avec fallback automatique `mediafilez.forgecdn.net` / `edge.forgecdn.net` et vérification de signature ZIP `PK`).
+1. Sélectionnez votre instance active en haut de la page.
+2. Recherchez un mod (ex. *JEI*, *JourneyMap*, *Sodium*).
+3. Seules les versions **compatibles** avec votre Minecraft et votre loader s'affichent.
+4. Cliquez sur **Installer** pour prendre la dernière version, ou ouvrez la liste des versions pour en choisir une précise !
 
-## 3. Installer un modpack (en lots)
+## 3. Installer un modpack complet (même 400+ mods)
 
-- Les gros modpacks (300 à 400+ mods) sont installés par lots (`prepare` → `install-batch` → `finalize`) pour éviter les timeouts des hébergements mutualisés.
-- À la fin de l’installation, le résumé distingue clairement :
-  - **Installés** : fichiers `.jar` valides téléchargés et enregistrés.
-  - **Ignorés (non-.jar)** : dépendances de ressources/non-mods présentes dans le manifeste.
-  - **Échecs** : erreurs réseau ou blocages développeur CurseForge (liste détaillée dépliable).
+Les gros modpacks sont installés **par petits lots** pour ne jamais faire planter votre hébergement web. À la fin, un résumé clair vous indique :
+- **Installés** : les mods téléchargés et prêts à jouer.
+- **Ignorés (non-.jar)** : fichiers non-mods ou ressources secondaires du pack.
+- **Échecs** : mods bloqués au téléchargement externe par leur auteur (vous pouvez les ajouter à la main dans le gestionnaire de fichiers).
 
-## 4. Mods externes, Murmur2 & mises à jour
+## 4. Mises à jour en 1 clic & mods externes
 
-- Les fichiers `.jar` déposés manuellement sont séparés des mods CurseForge.
-- Le bouton de **réconciliation Murmur2** identifie automatiquement les mods externes existants pour les rattacher à CurseForge et activer les **mises à jour en un clic**.
-- Les mods optionnels liés à CurseForge restent automatiquement synchronisés lors d’une mise à jour ou suppression.
+- Les fichiers `.jar` déposés à la main sont séparés des mods CurseForge.
+- Cliquez sur **Réconcilier** (empreinte Murmur2) pour reconnaître automatiquement vos anciens mods et activer la **mise à jour en 1 clic**.
