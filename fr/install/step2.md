@@ -19,7 +19,7 @@ Ouvrez `package.json` à la racine du fork :
   "productName": "Mon Serveur Launcher",
   "version": "1.0.0",
   "description": "Launcher officiel de Mon Serveur",
-  "author": "Votre-Pseudo, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "author": "Votre-Pseudo, CentralCorp",
   "env": "panel",
   "settings": "https://panel.votresite.fr/",
   "repository": {

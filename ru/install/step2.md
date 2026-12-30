@@ -19,7 +19,7 @@ description: Настройте package.json, tauri.conf.json, Cargo.toml и URL
   "productName": "Moy Server Launcher",
   "version": "1.0.0",
   "description": "Официальный лаунчер для Moy Server",
-  "author": "Ваш-Ник, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "author": "Ваш-Ник, CentralCorp",
   "env": "panel",
   "settings": "https://panel.vashsite.ru/",
   "repository": {

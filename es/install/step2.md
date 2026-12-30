@@ -19,7 +19,7 @@ Abre `package.json` en la raíz de tu fork:
   "productName": "Mi Servidor Launcher",
   "version": "1.0.0",
   "description": "Launcher oficial de Mi Servidor",
-  "author": "Tu-Nombre, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "author": "Tu-Nombre, CentralCorp",
   "env": "panel",
   "settings": "https://panel.tusitio.com/",
   "repository": {

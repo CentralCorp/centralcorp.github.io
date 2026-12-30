@@ -19,7 +19,7 @@ Passe die Identität deines Launchers an (Name, Version, Icon, GitHub-Repository
   "productName": "Mein Server Launcher",
   "version": "1.0.0",
   "description": "Offizieller Launcher für Mein Server",
-  "author": "Dein-Name, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "author": "Dein-Name, CentralCorp",
   "env": "panel",
   "settings": "https://panel.deineseite.de/",
   "repository": {

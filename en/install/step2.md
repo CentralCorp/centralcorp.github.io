@@ -19,7 +19,7 @@ Open `package.json` at the root of your fork:
   "productName": "My Server Launcher",
   "version": "1.0.0",
   "description": "Official launcher for My Server",
-  "author": "Your-Name, Riptiaz/Boulldogo/Vexato/Luuxis",
+  "author": "Your-Name, CentralCorp",
   "env": "panel",
   "settings": "https://panel.yoursite.com/",
   "repository": {
