@@ -16,11 +16,11 @@ Les dépôts officiels de **CentralCorp** sont téléchargeables gratuitement, s
 | **centralcorp-auth-guard** | [GitHub](https://github.com/CentralCorp/centralcorp-auth-guard) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) + [permission additionnelle](https://github.com/CentralCorp/centralcorp-auth-guard/blob/main/ADDITIONAL-PERMISSIONS.md) | Gratuit |
 | **minecraft-rust-core** | [GitHub](https://github.com/CentralCorp/minecraft-rust-core) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) + [permission additionnelle](https://github.com/CentralCorp/minecraft-rust-core/blob/main/ADDITIONAL-PERMISSIONS.md) | Gratuit |
 | **Documentation** | [GitHub](https://github.com/CentralCorp/centralcorp.github.io) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) + [permission additionnelle](https://github.com/CentralCorp/centralcorp.github.io/blob/main/ADDITIONAL-PERMISSIONS.md) | Gratuit |
-| **CentralCorp Installer** | [GitHub](https://github.com/CentralCorp/Installer) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) *(licence inchangée, base Azuriom sous MIT)* | Gratuit |
+| **CentralCorp Installer** | [GitHub](https://github.com/CentralCorp/Installer) | [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) + [permission additionnelle](https://github.com/CentralCorp/Installer/blob/master/ADDITIONAL-PERMISSIONS.md) *(base Azuriom sous MIT, voir `THIRD_PARTY_NOTICES.md`)* | Gratuit |
 | **Plugin Azuriom CentralCorp** *(privé)* | [Azuriom Market](https://market.azuriom.com/resources/163) | Propriétaire *(dépôt privé)* | **3,99€** |
 
 ::: tip Permission additionnelle « Serveur de jeu » (`ADDITIONAL-PERMISSIONS.md`)
-Le texte officiel de la licence **PolyForm Noncommercial 1.0.0** reste intact. Sur les dépôts concernés (ci-dessus, hors *Installer* et plugin payant), **CentralCorp** accorde une permission additionnelle séparée :
+Le texte officiel de la licence **PolyForm Noncommercial 1.0.0** reste intact. Sur l’ensemble des dépôts publics CentralCorp ci-dessus (hors plugin Azuriom payant), **CentralCorp** accorde une permission additionnelle séparée :
 
 - ✅ **Autorisé** : utiliser le logiciel pour exploiter un serveur Minecraft / de jeu accessible gratuitement aux joueurs, même s’il inclut une boutique, des grades payants, des cosmétiques ou des dons.
 - ✅ **Autorisé** : distribuer gratuitement le launcher compilé aux joueurs de ce serveur.
