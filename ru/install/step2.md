@@ -35,7 +35,7 @@ description: Настройте package.json, tauri.conf.json, Cargo.toml и URL
 - `"azuriom"`: если вы используете **[плагин Azuriom](https://market.azuriom.com/resources/163)** (без внешнего API-плагина). Тогда `settings` должен указывать на корневой URL вашего сайта Azuriom (напр. `https://vashsite.ru/`).
 
 ::: danger ❌ Обязательное указание авторов
-Сохраняйте исходные кредиты в поле `author` и добавляйте своё имя рядом согласно лицензии [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) (коммерческое использование и распространение запрещены без письменного разрешения).
+Сохраняйте `CentralCorp` в поле `author` и добавляйте своё имя рядом согласно лицензии [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). Благодаря отдельному [дополнительному разрешению](https://github.com/CentralCorp/CentralCorp-Launcher/blob/master/ADDITIONAL-PERMISSIONS.md) вы можете использовать ПО для бесплатного доступа к Minecraft-серверу (даже с магазином, платными рангами, косметикой или донатами) и бесплатно распространять скомпилированный лаунчер; продажа, перепродажа, аренда или предложение ПО или форка как платного SaaS остаются запрещены.
 :::
 
 ## 2. Настроить `src-tauri/tauri.conf.json` и `src-tauri/Cargo.toml`

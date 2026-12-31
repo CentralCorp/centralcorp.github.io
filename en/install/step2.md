@@ -35,7 +35,7 @@ Open `package.json` at the root of your fork:
 - `"azuriom"`: if you use **[the Azuriom plugin](https://market.azuriom.com/resources/163)** (no external API plugin needed). `settings` must then point to your Azuriom site root URL (e.g. `https://yoursite.com/`).
 
 ::: danger ❌ Mandatory attribution
-Keep the original credits in `author` and add your name alongside them, in accordance with the launcher’s [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) license (commercial use and redistribution prohibited without written permission).
+Keep `CentralCorp` in `author` and add your name alongside it, in accordance with the launcher’s [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) license. Under the separate [additional permission](https://github.com/CentralCorp/CentralCorp-Launcher/blob/master/ADDITIONAL-PERMISSIONS.md), you may use it to run a free-to-access Minecraft server (even with a store, paid ranks, cosmetics, or donations) and distribute the compiled launcher for free; selling, reselling, renting, or offering the software or any fork as a paid SaaS remains forbidden.
 :::
 
 ## 2. Configure `src-tauri/tauri.conf.json` and `src-tauri/Cargo.toml`

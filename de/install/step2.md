@@ -35,7 +35,7 @@ Passe die Identität deines Launchers an (Name, Version, Icon, GitHub-Repository
 - `"azuriom"`: wenn du **[das Azuriom-Plugin](https://market.azuriom.com/resources/163)** nutzt (ohne externes API-Plugin). `settings` muss dann auf die Basis-URL deiner Azuriom-Website zeigen (z. B. `https://deineseite.de/`).
 
 ::: danger ❌ Pflichtangabe (Attribution)
-Behalte die ursprünglichen Credits in `author` bei und füge deinen Namen daneben hinzu – gemäß der [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)-Lizenz des Launchers (kommerzielle Nutzung und Weiterverbreitung ohne schriftliche Erlaubnis untersagt).
+Behalte `CentralCorp` in `author` bei und füge deinen Namen daneben hinzu – gemäß der [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)-Lizenz des Launchers. Mit der separaten [Zusatzgenehmigung](https://github.com/CentralCorp/CentralCorp-Launcher/blob/master/ADDITIONAL-PERMISSIONS.md) darfst du die Software für einen kostenlos zugänglichen Minecraft-Server nutzen (auch mit Shop, bezahlten Rängen, Kosmetika oder Spenden) und den kompilierten Launcher kostenlos verteilen; der Verkauf, Weiterverkauf, die Vermietung oder das Anbieten als kostenpflichtiges SaaS (inkl. Forks) bleibt untersagt.
 :::
 
 ## 2. `src-tauri/tauri.conf.json` und `src-tauri/Cargo.toml` konfigurieren
